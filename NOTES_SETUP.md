@@ -1,24 +1,58 @@
-# Notes and poems
+# Supabase Auth and writing studio
 
-The notes editor saves drafts and published pieces through `/api/notes`. Published
-notes are visible to everyone. Drafts require editor sign-in.
+The studio and reader accounts use Supabase Auth. Publishing and moderation
+require a user ID in `portfolio_admins`. No shared editor password is used.
+
+## Database
+
+For a new project run `supabase/notes.sql`, `supabase/community.sql`, then
+`supabase/auth.sql` in the Supabase SQL Editor. If you already ran the first
+two, run only `auth.sql`. The optional `notes-seed.sql` imports sample writing.
+The old custom reader tables remain private. Their accounts and comments do
+not automatically migrate to Supabase Auth.
+
+## Vercel environment variables
+
+Set these under Project Settings → Environment Variables for Production.
+
+- `SUPABASE_URL` — project URL
+- `SUPABASE_PUBLISHABLE_KEY` — publishable key beginning `sb_publishable_`
+- `SUPABASE_SECRET_KEY` — server-only secret key beginning `sb_secret_`
+- `SITE_URL` — public HTTPS site origin
+- `COMMUNITY_SECRET` — random 32+ character secret for unsubscribe links
+- `RESEND_API_KEY` and `EMAIL_FROM` — Resend key and verified sender
+- `CRON_SECRET` — separate random secret for the notification worker
+
+Remove `NOTES_EDITOR_PASSWORD` if previously configured. Never expose the
+secret key or other secrets through public variables. Redeploy after changes.
+
+## Supabase Auth
+
+In Authentication settings enable email confirmation. Set the Site URL to
+your public site and add `https://YOUR_SITE/account` and
+`https://YOUR_SITE/account/reset` to allowed redirect URLs. Configure custom
+SMTP for confirmation and recovery emails before opening registration.
+Resend can provide SMTP credentials.
+
+## Create the admin
+
+1. After deployment, visit `/account` and create the account with
+   `fisayomiariyo@gmail.com`. Confirm the email using the link.
+2. In Supabase SQL Editor run `supabase/promote-admin.sql` once. It grants
+   studio access to the confirmed account's user ID.
+3. Sign in at `/studio`. Other confirmed users can comment and subscribe
+   without publishing access.
+
+## Notifications
+
+Publishing a new piece queues emails for opted-in readers. Editing a published
+piece does not send another notification. A daily Vercel cron retries queued
+deliveries, with up to 20 jobs per run. For larger audiences, adjust the
+schedule and batch size for your hosting plan and monitor pending jobs.
 
 ## Local development
 
-Run `npm install` and `npm run dev`. Open **Notes → Write a note**. Without a
-configured database, development uses `.data/notes.json`, which is ignored by
-Git. The loopback-only default editor password is `local-editor`. Set
-`NOTES_EDITOR_PASSWORD` in `.env.local` to use your own password.
-
-## Production on Vercel
-
-1. Create a Supabase project and run `supabase/notes.sql` in its SQL editor.
-2. Optionally run `supabase/notes-seed.sql` to import the existing pieces.
-3. Set `SUPABASE_URL`, `SUPABASE_SECRET_KEY` and
-   `NOTES_EDITOR_PASSWORD` in the Vercel project’s environment variables.
-   Use a unique password of at least 16 characters.
-4. Redeploy. Sign in from **Notes → Write a note**.
-
-Keep the Supabase secret key and editor password on the server. Never prefix
-them with `VITE_` or commit them. Production uses the database and never the
-development file store. Static-only hosting cannot run the API.
+Run `npm install` and `npm run dev`. Configure the Supabase variables in
+`.env.local` for authentication and editing. Without Supabase, the public
+development notes use the local sample file. No local editor password bypass
+is available.

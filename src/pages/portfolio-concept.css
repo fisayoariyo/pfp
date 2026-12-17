@@ -382,3 +382,44 @@
 @media (prefers-reduced-motion: reduce) {
   .concept-project, .concept-project__browser { transition: none; }
 }
+
+.community-account { max-width: 620px; }
+.community-account h1 {
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  font-weight: 600;
+  letter-spacing: -0.07em;
+  line-height: 1;
+  margin: 0.8rem 0 1.2rem;
+}
+.community-account > p, .community-discussion > p { color: var(--muted); margin: 1rem 0; }
+.community-form, .community-form label { display: grid; gap: 0.55rem; }
+.community-form { margin: 1.5rem 0; gap: 1rem; max-width: 620px; }
+.community-form label { font-size: 0.95rem; font-weight: 600; }
+.community-form input:not([type="checkbox"]), .community-form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  padding: 0.8rem 1rem;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+.community-form textarea { resize: vertical; }
+.community-form .community-check { display: flex; align-items: start; gap: 0.65rem; font-weight: 400; }
+.community-check input { margin-top: 0.2rem; }
+.community-form .concept-button { justify-self: start; }
+.community-switch { display: flex; flex-wrap: wrap; gap: 1rem; }
+.community-switch button, .community-form button.concept-text-link, .community-comments button {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.community-discussion { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 2rem; }
+.community-discussion h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -0.06em; margin: 0.5rem 0; }
+.community-comments article { border-bottom: 1px solid var(--line); padding: 1.2rem 0; }
+.community-comments header { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: baseline; }
+.community-comments time { color: var(--muted); font-size: 0.8rem; }
+.community-comments p { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0.5rem 0; }
+.community-replies { margin-left: clamp(1rem, 4vw, 3rem); }
+.community-comments button + button { margin-left: 1rem; }

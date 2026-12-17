@@ -1,17 +1,13 @@
-import { createHash, timingSafeEqual } from 'node:crypto'
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
+import { communityConfig, hash } from './community-security.mjs'
+import { deliverNotifications } from './notifications.mjs'
+import { authenticatedUser, isAdmin } from './supabase-auth.mjs'
 
 const localDir = resolve('.data')
 const localFile = resolve(localDir, 'notes.json')
 let writes = Promise.resolve()
 const fields = 'slug,published,draft,updated_at'
-const digest = (value) => createHash('sha256').update(value).digest()
-
-function authorized(header, password) {
-  if (!password || typeof header !== 'string' || !header.startsWith('Bearer ')) return false
-  return timingSafeEqual(digest(header.slice(7)), digest(password))
-}
 
 function validPiece(piece) {
   return piece && typeof piece === 'object' &&
@@ -67,20 +63,31 @@ export async function handleNotesRequest(req, res, { development = false, env = 
     res.end(JSON.stringify(data))
   }
   const url = new URL(req.url || '/', 'http://localhost')
-  const password = env.NOTES_EDITOR_PASSWORD || (development ? 'local-editor' : '')
   const useLocal = development && !env.SUPABASE_URL && !env.SUPABASE_SECRET_KEY
-  if (!development && (!password || password.length < 16)) {
-    return send(503, { error: 'Notes editor is not configured.' })
-  }
   if (!useLocal && (!env.SUPABASE_URL || !env.SUPABASE_SECRET_KEY)) {
     return send(503, { error: 'Notes database is not configured.' })
   }
   const manage = url.searchParams.get('manage') === '1'
   const needsAuth = manage || req.method !== 'GET'
-  const remote = req.socket?.remoteAddress || ''
-  const loopback = ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(remote)
-  if (needsAuth && ((!env.NOTES_EDITOR_PASSWORD && development && !loopback) || !authorized(req.headers.authorization, password))) {
-    return send(401, { error: 'Editor sign-in required.' })
+  if (needsAuth && !development) {
+    try {
+      const ip = String(req.headers['x-forwarded-for'] || req.socket?.remoteAddress || '').split(',')[0].trim()
+      const count = await database(env, 'rpc/consume_portfolio_limit', {
+        method: 'POST', body: JSON.stringify({ p_key: hash('editor:' + ip), p_seconds: 900 }),
+      })
+      if (count > 120) return send(429, { error: 'Too many editor requests. Please try again later.' })
+    } catch {
+      return send(503, { error: 'Editor rate limiting is not configured.' })
+    }
+  }
+  if (needsAuth) {
+    const user = await authenticatedUser(req, env)
+    if (!user) return send(401, { error: 'Sign in with your Supabase account.' })
+    try {
+      if (!await isAdmin(user, env)) return send(403, { error: 'Admin access required.' })
+    } catch {
+      return send(503, { error: 'Admin access is not configured.' })
+    }
   }
   try {
     if (req.method === 'GET') {
@@ -112,6 +119,12 @@ export async function handleNotesRequest(req, res, { development = false, env = 
       method: 'POST',
       body: JSON.stringify({ p_slug: slug, p_piece: piece, p_publish: body.publish }),
     })
+    if (body.publish && !development) {
+      const config = communityConfig(env, false)
+      if (config) {
+        try { await deliverNotifications(env, config, 3) } catch { /* The scheduled worker retries queued jobs. */ }
+      }
+    }
     return send(200, { ok: true })
   } catch {
     return send(500, { error: 'Unable to access notes. Please try again.' })

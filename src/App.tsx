@@ -2,8 +2,9 @@ import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-
 import { ScrollToHash } from './components/ScrollToHash'
 import {
   PortfolioConcept, PortfolioProject, PortfolioNote, PortfolioWorkIndex,
-  PortfolioAbout, PortfolioNotesIndex, PortfolioNoteEditor,
+  PortfolioAbout, PortfolioNotesIndex, PortfolioNoteEditor, PortfolioStudio,
 } from './pages/PortfolioConcept'
+import { AccountAction, ReaderAccount } from './pages/CommunityPages'
 
 function NoteRedirect() {
   const { slug } = useParams()
@@ -24,8 +25,15 @@ export default function App() {
         <Route path="/work" element={<PortfolioWorkIndex />} />
         <Route path="/about" element={<PortfolioAbout />} />
         <Route path="/notes" element={<PortfolioNotesIndex />} />
-        <Route path="/notes/write" element={<PortfolioNoteEditor key="new" />} />
-        <Route path="/notes/edit/:slug" element={<PortfolioNoteEditor />} />
+        <Route path="/studio" element={<PortfolioStudio />} />
+        <Route path="/studio/write" element={<PortfolioNoteEditor key="new" />} />
+        <Route path="/studio/edit/:slug" element={<PortfolioNoteEditor />} />
+        <Route path="/notes/write" element={<Navigate to="/studio" replace />} />
+        <Route path="/notes/edit/:slug" element={<Navigate to="/studio" replace />} />
+        <Route path="/account" element={<ReaderAccount />} />
+        <Route path="/account/verify" element={<AccountAction key="verify" action="verify" />} />
+        <Route path="/account/unsubscribe" element={<AccountAction key="unsubscribe" action="unsubscribe" />} />
+        <Route path="/account/reset" element={<AccountAction key="reset" action="reset" />} />
         <Route path="/work/:slug" element={<PortfolioProject />} />
         <Route path="/notes/:slug" element={<PortfolioNote />} />
         <Route path="/portfolio-v2" element={<Navigate to="/" replace />} />

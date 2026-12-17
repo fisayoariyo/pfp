@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { categoryLabels, projects, type Project } from '../data/projects'
 import { useNotes } from '../data/noteStore'
 import { type WritingPiece } from '../data/writing'
+import { NoteDiscussion } from './NoteDiscussion'
 import './portfolio-concept.css'
 
 const selected = projects.filter((project) => !project.liveUrl?.includes('localhost')).slice(0, 6)
@@ -192,7 +193,7 @@ export function PortfolioConcept() {
 
 export function PortfolioNote() {
   const { slug } = useParams()
-  const { published, loading, error, authenticated } = useNotes()
+  const { published, loading, error } = useNotes()
   const piece = published.find((item) => item.slug === slug)
   return (
     <div className="concept-page">
@@ -207,7 +208,7 @@ export function PortfolioNote() {
             <div className="concept-note__body">
               {piece.body.map((paragraph, index) => <p key={index}>{paragraph || '\u00a0'}</p>)}
             </div>
-            {authenticated && <Link className="concept-text-link concept-section-link" to={'/notes/edit/' + piece.slug}>Edit note <Arrow /></Link>}
+            <NoteDiscussion key={piece.slug} slug={piece.slug} />
           </>
         ) : <h1>Note not found</h1>}
       </main>
@@ -254,7 +255,7 @@ export function PortfolioProject() {
   )
 }
 
-function PageFrame({ children }: { children: ReactNode }) {
+export function PageFrame({ children }: { children: ReactNode }) {
   return (
     <div className="concept-page">
       <ConceptHeader />
@@ -303,15 +304,14 @@ export function PortfolioAbout() {
 }
 
 export function PortfolioNotesIndex() {
-  const { published, entries, authenticated, loading, error, logout } = useNotes()
-  const drafts = entries.flatMap((entry) => entry.draft ? [entry.draft] : [])
+  const { published, loading, error } = useNotes()
   return (
     <PageFrame>
       <div className="concept-inner__heading">
         <span className="concept-kicker">Writing / Archive</span>
         <h1>Notes &amp; poems</h1>
         <p>Personal writing on the city, creativity and making things.</p>
-        <Link className="concept-button concept-inner__cta" to="/notes/write">Write a note <Arrow /></Link>
+        <Link className="concept-text-link concept-inner__cta" to="/account">Reader account &amp; email updates <Arrow /></Link>
       </div>
       <div className="concept-notes__list">
         {loading && <p role="status">Loading notes…</p>}
@@ -324,52 +324,66 @@ export function PortfolioNotesIndex() {
           </Link>
         ))}
       </div>
-      <section className="concept-writing-desk">
-        <span className="concept-kicker">Writing desk</span>
-        <h2>Write a note</h2>
-        <p>{authenticated ? 'Your drafts are saved on the server.' : 'Sign in to write, save drafts and publish poems.'}</p>
-        <div className="concept-desk-actions">
-          <Link className="concept-button" to="/notes/write">New poem <Arrow /></Link>
-          {authenticated && <button className="concept-text-link" type="button" onClick={logout}>Sign out</button>}
-        </div>
-        {drafts.length > 0 && (
-          <div className="concept-drafts">
-            <h3>Drafts</h3>
-            {drafts.map((piece) => <Link key={piece.slug} to={'/notes/edit/' + piece.slug}>{piece.title} <Arrow /></Link>)}
-          </div>
-        )}
-      </section>
     </PageFrame>
   )
 }
 
+export function PortfolioStudio() {
+  const { authenticated, authLoading, managed, entries, logout } = useNotes()
+  if (authLoading || (authenticated && !managed)) return <PageFrame><p role="status">Loading studio…</p></PageFrame>
+  if (!authenticated) return <EditorSignIn />
+  return <PageFrame>
+    <div className="concept-inner__heading">
+      <span className="concept-kicker">Private studio</span>
+      <h1>Writing studio</h1>
+      <p>Manage your drafts and published writing.</p>
+      <div className="concept-desk-actions">
+        <Link className="concept-button" to="/studio/write">New poem <Arrow /></Link>
+        <button className="concept-text-link" type="button" onClick={logout}>Sign out</button>
+      </div>
+    </div>
+    <div className="concept-drafts">
+      {entries.map((entry) => <Link key={entry.slug} to={'/studio/edit/' + entry.slug}>
+        {(entry.draft || entry.published)?.title || entry.slug} · {entry.draft ? 'Draft' : 'Published'} <Arrow />
+      </Link>)}
+    </div>
+  </PageFrame>
+}
+
 export function PortfolioNoteEditor() {
-  const { authenticated } = useNotes()
+  const { authenticated, authLoading, managed } = useNotes()
+  if (authLoading || (authenticated && !managed)) return <PageFrame><p role="status">Loading studio…</p></PageFrame>
   return authenticated ? <NoteEditorForm /> : <EditorSignIn />
 }
 
 function EditorSignIn() {
-  const { login, error } = useNotes()
+  const { login, error, reader, logout } = useNotes()
+  const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [busy, setBusy] = useState(false)
+  const [message, setMessage] = useState('')
   return (
     <PageFrame>
       <div className="concept-editor">
-        <Link className="concept-text-link" to="/notes">← All notes</Link>
+        <Link className="concept-text-link" to="/notes">← Public notes</Link>
         <div className="concept-inner__heading">
           <span className="concept-kicker">Writing desk</span>
           <h1>Editor sign in</h1>
-          <p>Enter your editor password to write and publish.</p>
+          <p>Sign in with your authorized Supabase admin account.</p>
         </div>
         <form onSubmit={async (event) => {
           event.preventDefault()
           setBusy(true)
-          await login(password)
-          setBusy(false)
+          setMessage('')
+          try { await login(email, password) }
+          catch (reason) { setMessage(reason instanceof Error ? reason.message : 'Sign-in failed.') }
+          finally { setBusy(false) }
         }}>
-          <label>Editor password<input type="password" autoComplete="current-password" value={password} onChange={(event) => setPassword(event.target.value)} required /></label>
+          {reader && <p>Signed in as {reader.email}. This account has no studio access. <button type="button" onClick={logout}>Sign out</button></p>}
+          <label>Admin email<input type="email" autoComplete="email" value={email} onChange={(event) => setEmail(event.target.value)} required /></label>
+          <label>Password<input type="password" autoComplete="current-password" value={password} onChange={(event) => setPassword(event.target.value)} required /></label>
           <button className="concept-button" type="submit" disabled={busy}>{busy ? 'Signing in…' : 'Sign in'}</button>
-          {error && <p role="alert">{error}</p>}
+          {(message || error) && <p role="alert">{message || error}</p>}
         </form>
       </div>
     </PageFrame>
@@ -408,7 +422,7 @@ function NoteEditorForm() {
     if (publish) {
       navigate('/notes/' + id)
     } else if (!slug) {
-      navigate('/notes/edit/' + id, { replace: true })
+      navigate('/studio/edit/' + id, { replace: true })
     } else {
       setMessage('Draft saved on the server.')
     }
@@ -417,7 +431,7 @@ function NoteEditorForm() {
   return (
     <PageFrame>
       <div className="concept-editor">
-        <Link className="concept-text-link" to="/notes">← All notes</Link>
+        <Link className="concept-text-link" to="/studio">← Writing studio</Link>
         <div className="concept-inner__heading">
           <span className="concept-kicker">Writing desk</span>
           <h1>{slug ? 'Edit note' : 'New note'}</h1>

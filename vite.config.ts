@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 import { copyFileSync, existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { handleNotesRequest } from './server/notes-api.mjs'
+import { handleCommunityRequest } from './server/community-api.mjs'
 
 /** GitHub Pages: serve the SPA for /work, /about, etc. on refresh/direct links */
 function spaFallback(): Plugin {
@@ -22,14 +23,18 @@ function notesApi(env: Record<string, string>): Plugin {
     name: 'portfolio-notes-api',
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
-        if (req.url?.split('?')[0] !== '/api/notes') return next()
-        void handleNotesRequest(req, res, { development: true, env })
+        const path = req.url?.split('?')[0]
+        if (path === '/api/community') return void handleCommunityRequest(req, res, { development: true, env })
+        if (path === '/api/notes') return void handleNotesRequest(req, res, { development: true, env })
+        next()
       })
     },
     configurePreviewServer(server) {
       server.middlewares.use((req, res, next) => {
-        if (req.url?.split('?')[0] !== '/api/notes') return next()
-        void handleNotesRequest(req, res, { development: true, env })
+        const path = req.url?.split('?')[0]
+        if (path === '/api/community') return void handleCommunityRequest(req, res, { development: true, env })
+        if (path === '/api/notes') return void handleNotesRequest(req, res, { development: true, env })
+        next()
       })
     },
   }

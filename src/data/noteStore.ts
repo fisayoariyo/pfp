@@ -1,29 +1,28 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import type { WritingPiece } from './writing'
+import { accessToken, communityRequest, readerLogout, useAuth } from './communityStore'
 
 type Entry = { slug: string; draft: WritingPiece | null; published: WritingPiece | null }
-type State = { published: WritingPiece[]; entries: Entry[]; authenticated: boolean; loading: boolean; error: string }
-const sessionKey = 'fisayo-notes-editor'
-const listeners = new Set<() => void>()
-let state: State = { published: [], entries: [], authenticated: false, loading: true, error: '' }
-let token = ''
+type State = { published: WritingPiece[]; entries: Entry[]; managed: boolean; loading: boolean; error: string }
+let state: State = { published: [], entries: [], managed: false, loading: true, error: '' }
 let started = false
-
-function update(patch: Partial<State>) {
-  state = { ...state, ...patch }
-  listeners.forEach((listener) => listener())
-}
+let managing = ''
+const listeners = new Set<() => void>()
+const snapshot = () => state
 function subscribe(listener: () => void) {
   listeners.add(listener)
   return () => { listeners.delete(listener) }
 }
-const snapshot = () => state
-
-async function request(path = '', password = '', body?: { piece: WritingPiece; publish: boolean }) {
+function update(patch: Partial<State>) {
+  state = { ...state, ...patch }
+  listeners.forEach((listener) => listener())
+}
+async function request(path = '', manage = false, body?: { piece: WritingPiece; publish: boolean }) {
+  const token = manage || body ? await accessToken() : ''
   const response = await fetch('/api/notes' + path, {
     method: body ? 'POST' : 'GET',
     headers: {
-      ...(password ? { Authorization: 'Bearer ' + password } : {}),
+      ...(token ? { Authorization: 'Bearer ' + token } : {}),
       ...(body ? { 'Content-Type': 'application/json' } : {}),
     },
     ...(body ? { body: JSON.stringify(body) } : {}),
@@ -33,7 +32,6 @@ async function request(path = '', password = '', body?: { piece: WritingPiece; p
   if (!response.ok) throw new Error(result.error || 'Unable to access notes.')
   return result
 }
-
 async function refresh() {
   try {
     const result = await request()
@@ -42,30 +40,23 @@ async function refresh() {
     update({ loading: false, error: error instanceof Error ? error.message : 'Unable to load notes.' })
   }
 }
-
-async function login(password: string) {
+async function loadManage(id: string) {
+  managing = id
+  update({ managed: false, entries: [] })
   try {
-    const result = await request('?manage=1', password)
-    token = password
-    try { sessionStorage.setItem(sessionKey, password) } catch { /* Session storage is optional. */ }
-    update({ authenticated: true, entries: result.notes, error: '' })
-    return true
+    const result = await request('?manage=1', true)
+    if (managing === id) update({ entries: result.notes, managed: true, error: '' })
   } catch (error) {
-    update({ error: error instanceof Error ? error.message : 'Sign-in failed.' })
-    return false
+    if (managing === id) update({ managed: true, error: error instanceof Error ? error.message : 'Unable to load drafts.' })
   }
 }
-
-function logout() {
-  token = ''
-  try { sessionStorage.removeItem(sessionKey) } catch { /* Session storage is optional. */ }
-  update({ authenticated: false, entries: [], error: '' })
+export async function hideComment(id: string) {
+  await communityRequest('hide-comment', { id })
 }
-
 async function save(piece: WritingPiece, publish: boolean) {
   try {
-    await request('', token, { piece, publish })
-    const result = await request('?manage=1', token)
+    await request('', true, { piece, publish })
+    const result = await request('?manage=1', true)
     update({ entries: result.notes, error: '' })
     await refresh()
     return true
@@ -74,19 +65,22 @@ async function save(piece: WritingPiece, publish: boolean) {
     return false
   }
 }
-
-function initialize() {
-  if (started) return
-  started = true
-  void refresh()
-  try {
-    const saved = sessionStorage.getItem(sessionKey)
-    if (saved) void login(saved).then((ok) => { if (!ok) logout() })
-  } catch { /* Session storage is optional. */ }
-}
-
 export function useNotes() {
   const current = useSyncExternalStore(subscribe, snapshot, snapshot)
-  useEffect(initialize, [])
-  return { ...current, login, logout, save, refresh }
+  const { reader, loading: authLoading } = useAuth()
+  const adminId = reader?.admin ? reader.id : ''
+  useEffect(() => {
+    if (!started) { started = true; void refresh() }
+  }, [])
+  useEffect(() => {
+    if (authLoading) return
+    if (adminId && managing !== adminId) void loadManage(adminId)
+    if (!adminId && managing) {
+      managing = ''
+      update({ entries: [], managed: false })
+    }
+  }, [adminId, authLoading])
+  return { ...current, authenticated: Boolean(adminId), authLoading, reader,
+    login: (email: string, password: string) => communityRequest('login', { email, password }),
+    logout: readerLogout, save, refresh }
 }
