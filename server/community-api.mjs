@@ -6,6 +6,16 @@ import { verifyToken } from './community-security.mjs'
 const slugValid = (value) => typeof value === 'string' && value.length <= 120 && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value)
 const uuidValid = (value) => typeof value === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value)
 
+function isPublicKey(key) {
+  if (typeof key !== 'string') return false
+  if (/^sb_publishable_[A-Za-z0-9_-]+$/.test(key)) return true
+  // Legacy Supabase anon keys are JWTs. Never return service_role keys.
+  try {
+    const parts = key.split('.')
+    return parts.length === 3 && JSON.parse(Buffer.from(parts[1], 'base64url').toString()).role === 'anon'
+  } catch { return false }
+}
+
 async function profile(env, user) {
   const path = 'portfolio_profiles?user_id=eq.' + encodeURIComponent(user.id)
   let rows = await database(env, path)
@@ -30,8 +40,9 @@ export async function handleCommunityRequest(req, res, { env = process.env } = {
   }
   const url = new URL(req.url || '/', 'http://localhost')
   if (req.method === 'GET' && url.searchParams.has('config')) {
-    if (!env.SUPABASE_URL || !env.SUPABASE_PUBLISHABLE_KEY?.startsWith('sb_publishable_')) {
-      return send(503, { error: 'Supabase Auth is not configured with a publishable key.' })
+    if (!env.SUPABASE_URL) return send(503, { error: 'SUPABASE_URL is missing on the server.' })
+    if (!isPublicKey(env.SUPABASE_PUBLISHABLE_KEY)) {
+      return send(503, { error: 'SUPABASE_PUBLISHABLE_KEY is missing or is not a publishable/anon key.' })
     }
     return send(200, { url: env.SUPABASE_URL, key: env.SUPABASE_PUBLISHABLE_KEY })
   }
