@@ -1,31 +1,40 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import { Nav } from './components/Nav'
-import { DesktopDock } from './components/DesktopDock'
-import { HomePage } from './pages/HomePage'
-import { AboutPage } from './pages/AboutPage'
-import { WorkPage } from './pages/WorkPage'
-import { ContactPage } from './pages/ContactPage'
-import { WritingPage } from './pages/WritingPage'
-import { WritingPiecePage } from './pages/WritingPiecePage'
+import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom'
 import { ScrollToHash } from './components/ScrollToHash'
-import { Preloader } from './components/Preloader'
-import { PageFlash } from './components/PageFlash'
+import {
+  PortfolioConcept, PortfolioProject, PortfolioNote, PortfolioWorkIndex,
+  PortfolioAbout, PortfolioNotesIndex, PortfolioNoteEditor,
+} from './pages/PortfolioConcept'
+
+function NoteRedirect() {
+  const { slug } = useParams()
+  return <Navigate to={'/notes/' + (slug || '')} replace />
+}
+
+function ProjectRedirect() {
+  const { slug } = useParams()
+  return <Navigate to={'/work/' + (slug || '')} replace />
+}
 
 export default function App() {
   return (
     <BrowserRouter>
-      <Preloader />
-      <PageFlash />
       <ScrollToHash />
-      <Nav />
-      <DesktopDock />
       <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path="/work" element={<WorkPage />} />
-        <Route path="/writing" element={<WritingPage />} />
-        <Route path="/writing/:slug" element={<WritingPiecePage />} />
-        <Route path="/about" element={<AboutPage />} />
-        <Route path="/contact" element={<ContactPage />} />
+        <Route path="/" element={<PortfolioConcept />} />
+        <Route path="/work" element={<PortfolioWorkIndex />} />
+        <Route path="/about" element={<PortfolioAbout />} />
+        <Route path="/notes" element={<PortfolioNotesIndex />} />
+        <Route path="/notes/write" element={<PortfolioNoteEditor key="new" />} />
+        <Route path="/notes/edit/:slug" element={<PortfolioNoteEditor />} />
+        <Route path="/work/:slug" element={<PortfolioProject />} />
+        <Route path="/notes/:slug" element={<PortfolioNote />} />
+        <Route path="/portfolio-v2" element={<Navigate to="/" replace />} />
+        <Route path="/portfolio-v2/work/:slug" element={<ProjectRedirect />} />
+        <Route path="/portfolio-v2/notes/:slug" element={<NoteRedirect />} />
+        <Route path="/contact" element={<Navigate to="/#get-in-touch" replace />} />
+        <Route path="/writing" element={<Navigate to="/notes" replace />} />
+        <Route path="/writing/:slug" element={<NoteRedirect />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
   )
