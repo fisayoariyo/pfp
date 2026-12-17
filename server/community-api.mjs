@@ -73,6 +73,8 @@ export async function handleCommunityRequest(req, res, { env = process.env } = {
     if (req.method === 'GET' && url.searchParams.has('comments')) {
       const slug = url.searchParams.get('comments')
       if (!slugValid(slug)) return send(400, { error: 'Invalid note.' })
+      const notes = await database(env, 'portfolio_notes?slug=eq.' + encodeURIComponent(slug) + '&select=published')
+      if (!notes[0]?.published) return send(404, { error: 'Note not found.' })
       const comments = await database(env, 'portfolio_auth_comments?' + new URLSearchParams({
         slug: 'eq.' + slug, hidden: 'eq.false', select: 'id,name,body,created_at,parent_id', order: 'created_at.asc', limit: '200',
       }))

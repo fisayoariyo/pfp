@@ -329,7 +329,9 @@ export function PortfolioNotesIndex() {
 }
 
 export function PortfolioStudio() {
-  const { authenticated, authLoading, managed, entries, logout } = useNotes()
+  const { authenticated, authLoading, managed, entries, logout, removePublished } = useNotes()
+  const [removing, setRemoving] = useState('')
+  const [notice, setNotice] = useState('')
   if (authLoading || (authenticated && !managed)) return <PageFrame><p role="status">Loading studio…</p></PageFrame>
   if (!authenticated) return <EditorSignIn />
   return <PageFrame>
@@ -343,9 +345,19 @@ export function PortfolioStudio() {
       </div>
     </div>
     <div className="concept-drafts">
-      {entries.map((entry) => <Link key={entry.slug} to={'/studio/edit/' + entry.slug}>
-        {(entry.draft || entry.published)?.title || entry.slug} · {entry.draft ? 'Draft' : 'Published'} <Arrow />
-      </Link>)}
+      {entries.map((entry) => <div className="concept-draft-row" key={entry.slug}>
+        <Link to={'/studio/edit/' + entry.slug}>
+          {(entry.draft || entry.published)?.title || entry.slug} · {entry.published ? (entry.draft ? 'Published + draft' : 'Published') : 'Draft'} <Arrow />
+        </Link>
+        {entry.published && <button type="button" disabled={Boolean(removing)} onClick={async () => {
+          if (!window.confirm('Delete this post from the public site? A draft will remain in your studio so you can restore it.')) return
+          setRemoving(entry.slug)
+          const ok = await removePublished(entry.slug)
+          setNotice(ok ? 'Post removed from the public site. Its draft is still in the studio.' : 'Could not remove the post. Please try again.')
+          setRemoving('')
+        }}>{removing === entry.slug ? 'Removing…' : 'Delete from public'}</button>}
+      </div>)}
+      {notice && <p role="status">{notice}</p>}
     </div>
   </PageFrame>
 }

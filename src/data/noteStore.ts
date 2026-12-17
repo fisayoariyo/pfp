@@ -17,7 +17,7 @@ function update(patch: Partial<State>) {
   state = { ...state, ...patch }
   listeners.forEach((listener) => listener())
 }
-async function request(path = '', manage = false, body?: { piece: WritingPiece; publish: boolean }) {
+async function request(path = '', manage = false, body?: { piece: WritingPiece; publish: boolean } | { action: 'unpublish'; slug: string }) {
   const token = manage || body ? await accessToken() : ''
   const response = await fetch('/api/notes' + path, {
     method: body ? 'POST' : 'GET',
@@ -65,6 +65,18 @@ async function save(piece: WritingPiece, publish: boolean) {
     return false
   }
 }
+async function removePublished(slug: string) {
+  try {
+    await request('', true, { action: 'unpublish', slug })
+    const result = await request('?manage=1', true)
+    update({ entries: result.notes, error: '' })
+    await refresh()
+    return true
+  } catch (error) {
+    update({ error: error instanceof Error ? error.message : 'Unable to remove note.' })
+    return false
+  }
+}
 export function useNotes() {
   const current = useSyncExternalStore(subscribe, snapshot, snapshot)
   const { reader, loading: authLoading } = useAuth()
@@ -82,5 +94,5 @@ export function useNotes() {
   }, [adminId, authLoading])
   return { ...current, authenticated: Boolean(adminId), authLoading, reader,
     login: (email: string, password: string) => communityRequest('login', { email, password }),
-    logout: readerLogout, save, refresh }
+    logout: readerLogout, save, removePublished, refresh }
 }

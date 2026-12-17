@@ -9,6 +9,7 @@ test('Supabase identity controls publishing and moderation', async (t) => {
   const profiles = [{ user_id: 'reader', name: 'Reader', email: 'reader@example.com', subscribed: false },
     { user_id: 'admin', name: 'Admin', email: 'admin@example.com', subscribed: false }]
   let saves = 0
+  let note = { published: { title: 'Test' }, draft: null }
   t.mock.method(globalThis, 'fetch', async (input, options = {}) => {
     const url = new URL(input)
     const json = (value) => new Response(JSON.stringify(value), { status: 200 })
@@ -21,6 +22,13 @@ test('Supabase identity controls publishing and moderation', async (t) => {
     if (url.pathname.endsWith('/portfolio_profiles')) return json(profiles.filter((p) => 'eq.' + p.user_id === url.searchParams.get('user_id')))
     if (url.pathname.endsWith('/consume_portfolio_limit')) return json(1)
     if (url.pathname.endsWith('/save_portfolio_note')) { saves++; return new Response(null, { status: 204 }) }
+    if (url.pathname.endsWith('/portfolio_notes')) {
+      if (options.method === 'PATCH') {
+        note = { ...note, ...JSON.parse(options.body) }
+        return new Response(null, { status: 204 })
+      }
+      return json([note])
+    }
     if (url.pathname.endsWith('/portfolio_auth_comments')) return new Response(null, { status: 204 })
     return json([])
   })
@@ -36,6 +44,11 @@ test('Supabase identity controls publishing and moderation', async (t) => {
   assert.equal((await call(handleNotesRequest, 'POST', '/api/notes', { piece, publish: true }, 'reader')).status, 403)
   assert.equal((await call(handleNotesRequest, 'POST', '/api/notes', { piece, publish: true }, 'admin')).status, 200)
   assert.equal(saves, 1)
+  const remove = { action: 'unpublish', slug: 'test-poem' }
+  assert.equal((await call(handleNotesRequest, 'POST', '/api/notes', remove, 'reader')).status, 403)
+  assert.equal((await call(handleNotesRequest, 'POST', '/api/notes', remove, 'admin')).status, 200)
+  assert.equal(note.published, null)
+  assert.equal(note.draft.title, 'Test')
   assert.equal((await call(handleCommunityRequest, 'GET', '/api/community', undefined, 'reader')).result.user.admin, false)
   assert.equal((await call(handleCommunityRequest, 'GET', '/api/community', undefined, 'admin')).result.user.admin, true)
   const hide = { action: 'hide-comment', id: '00000000-0000-0000-0000-000000000001' }

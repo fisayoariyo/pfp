@@ -109,6 +109,20 @@ export async function handleNotesRequest(req, res, { development = false, env = 
     if (typeof body === 'string') {
       try { body = JSON.parse(body) } catch { return send(400, { error: 'Invalid JSON.' }) }
     }
+    if (body?.action === 'unpublish') {
+      const slug = body.slug
+      if (typeof slug !== 'string' || slug.length > 120 || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
+        return send(400, { error: 'Invalid note.' })
+      }
+      if (useLocal) return send(503, { error: 'Admin database is not configured.' })
+      const rows = await database(env, 'portfolio_notes?slug=eq.' + encodeURIComponent(slug) + '&select=published,draft')
+      if (!rows[0]?.published) return send(404, { error: 'Published note not found.' })
+      await database(env, 'portfolio_notes?slug=eq.' + encodeURIComponent(slug), {
+        method: 'PATCH',
+        body: JSON.stringify({ published: null, draft: rows[0].draft || rows[0].published, updated_at: new Date().toISOString() }),
+      })
+      return send(200, { ok: true })
+    }
     if (!body || !validPiece(body.piece) || typeof body.publish !== 'boolean') {
       return send(400, { error: 'Invalid note fields.' })
     }
