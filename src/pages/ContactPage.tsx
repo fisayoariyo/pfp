@@ -6,7 +6,6 @@ import { useNotes } from '../data/noteStore'
 import './contact.css'
 
 type Intent = 'Project inquiry' | 'Video call request'
-const budgets = ['Under ₦250,000', '₦250,000–₦500,000', '₦500,000–₦1,000,000', '₦1,000,000+', 'Under $500', '$500–$1,500', '$1,500–$3,000', '$3,000+']
 const bookingUrl = (() => {
   try {
     const url = new URL(import.meta.env.VITE_BOOKING_URL || 'https://calendar.app.google/ftoXd4LUz2NrqZBb8')
@@ -103,8 +102,6 @@ function VoiceNote({ onChange, onRecordingChange }: { onChange: (blob: Blob | nu
 
 export function ContactPage() {
   const [intent, setIntent] = useState<Intent>('Project inquiry')
-  const [budget, setBudget] = useState('')
-  const [customBudget, setCustomBudget] = useState('')
   const [voice, setVoice] = useState<Blob | null>(null)
   const [busy, setBusy] = useState(false)
   const [sent, setSent] = useState(false)
@@ -122,7 +119,6 @@ export function ContactPage() {
       return
     }
     form.set('intent', intent)
-    form.set('budget', budget === 'custom' ? customBudget : budget)
     if (voice && messageMode === 'voice') form.set('voice', voice, 'voice-note.' + (voice.type.includes('mp4') ? 'm4a' : voice.type.includes('ogg') ? 'ogg' : 'webm'))
     setBusy(true)
     try {
@@ -159,14 +155,9 @@ export function ContactPage() {
             <label>Your name<input name="name" autoComplete="name" maxLength={100} required /></label>
             <label>Email address<input name="email" type="email" autoComplete="email" maxLength={254} required /></label>
           </div>
-          <label>Budget range <small>Optional</small>
-            <select value={budget} onChange={(event) => setBudget(event.target.value)}>
-              <option value="">Choose a range</option>
-              {budgets.map((item) => <option key={item}>{item}</option>)}
-              <option value="custom">Enter my own amount</option>
-            </select>
+          <label>What is your budget? <small>Optional</small>
+            <input name="budget" placeholder="e.g. ₦500,000 or $1,000" maxLength={100} />
           </label>
-          {budget === 'custom' && <label>Your budget<input value={customBudget} onChange={(event) => setCustomBudget(event.target.value)} placeholder="Amount and currency" maxLength={100} required /></label>}
           <fieldset className="contact-composer">
             <legend>{intent === 'Video call request' ? 'What would you like to discuss?' : 'Tell me about your project'}</legend>
             <div className="contact-mode" aria-label="Message format">
