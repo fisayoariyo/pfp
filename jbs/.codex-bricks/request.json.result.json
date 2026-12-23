@@ -1,0 +1,183 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"name\":\"bricks\\/commit-site-foundation\",\"label\":\"Commit site foundation\",\"description\":\"Create a complete greenfield Bricks foundation from one compact manifest: native palette variables, fluid spacing and typography scales, a site-wide root theme style, header\\/footer templates with global conditions, and a published static homepage. Uses a durable same-key saga and stops before overwriting any saved design foundation.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"idempotencyKey\":{\"type\":\"string\",\"maxLength\":128,\"description\":\"Stable key for this exact foundation intent. Exact retries resume from the last verified resource.\"},\"palette\":{\"type\":\"object\",\"properties\":{\"name\":{\"type\":\"string\"},\"colors\":{\"type\":\"array\",\"description\":\"Five or more semantic root colors. Each row is { name, value }; name becomes a Bricks color variable.\",\"items\":{\"type\":\"object\",\"properties\":{\"name\":{\"type\":\"string\",\"description\":\"Semantic color name, for example Ink or Surface muted. It is canonicalized to a lowercase CSS variable such as --ink or --surface-muted; use that variable in document CSS and do not redeclare it in :root.\"},\"value\":{\"type\":\"string\"}},\"required\":[\"name\",\"value\"],\"additionalProperties\":false}}},\"required\":[\"name\",\"colors\"],\"additionalProperties\":false},\"typography\":{\"type\":\"object\",\"properties\":{\"bodyFontFamily\":{\"type\":\"string\"},\"headingFontFamily\":{\"type\":\"string\"},\"rootFontSize\":{\"type\":\"string\",\"description\":\"CSS html font-size basis. Default 62.5%.\"}},\"additionalProperties\":false},\"header\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"html\":{\"type\":\"string\"},\"css\":{\"type\":\"string\"}},\"required\":[\"title\",\"html\"],\"additionalProperties\":false},\"footer\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"html\":{\"type\":\"string\"},\"css\":{\"type\":\"string\"}},\"required\":[\"title\",\"html\"],\"additionalProperties\":false},\"home\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"html\":{\"type\":\"string\"},\"css\":{\"type\":\"string\"},\"slug\":{\"type\":\"string\"}},\"required\":[\"title\",\"html\"],\"additionalProperties\":false}},\"required\":[\"idempotencyKey\",\"palette\",\"header\",\"footer\",\"home\"],\"additionalProperties\":false,\"default\":{}},\"output_schema\":{\"type\":\"object\",\"properties\":{\"workflow\":{\"type\":\"string\"},\"transactionState\":{\"type\":\"string\"},\"completedSteps\":{\"type\":\"array\"},\"resources\":{\"type\":\"object\"},\"replayed\":{\"type\":\"boolean\"}}},\"meta\":{\"annotations\":{\"readonly\":null,\"destructive\":true,\"idempotent\":true},\"mcp\":{\"public\":true,\"annotations\":{\"destructive\":true,\"idempotent\":true}},\"show_in_rest\":true,\"public\":false}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "name": "bricks/commit-site-foundation",
+      "label": "Commit site foundation",
+      "description": "Create a complete greenfield Bricks foundation from one compact manifest: native palette variables, fluid spacing and typography scales, a site-wide root theme style, header/footer templates with global conditions, and a published static homepage. Uses a durable same-key saga and stops before overwriting any saved design foundation.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "idempotencyKey": {
+            "type": "string",
+            "maxLength": 128,
+            "description": "Stable key for this exact foundation intent. Exact retries resume from the last verified resource."
+          },
+          "palette": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "colors": {
+                "type": "array",
+                "description": "Five or more semantic root colors. Each row is { name, value }; name becomes a Bricks color variable.",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "description": "Semantic color name, for example Ink or Surface muted. It is canonicalized to a lowercase CSS variable such as --ink or --surface-muted; use that variable in document CSS and do not redeclare it in :root."
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "value"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "name",
+              "colors"
+            ],
+            "additionalProperties": false
+          },
+          "typography": {
+            "type": "object",
+            "properties": {
+              "bodyFontFamily": {
+                "type": "string"
+              },
+              "headingFontFamily": {
+                "type": "string"
+              },
+              "rootFontSize": {
+                "type": "string",
+                "description": "CSS html font-size basis. Default 62.5%."
+              }
+            },
+            "additionalProperties": false
+          },
+          "header": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "html": {
+                "type": "string"
+              },
+              "css": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "html"
+            ],
+            "additionalProperties": false
+          },
+          "footer": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "html": {
+                "type": "string"
+              },
+              "css": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "html"
+            ],
+            "additionalProperties": false
+          },
+          "home": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "html": {
+                "type": "string"
+              },
+              "css": {
+                "type": "string"
+              },
+              "slug": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "html"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "idempotencyKey",
+          "palette",
+          "header",
+          "footer",
+          "home"
+        ],
+        "additionalProperties": false,
+        "default": {}
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "workflow": {
+            "type": "string"
+          },
+          "transactionState": {
+            "type": "string"
+          },
+          "completedSteps": {
+            "type": "array"
+          },
+          "resources": {
+            "type": "object"
+          },
+          "replayed": {
+            "type": "boolean"
+          }
+        }
+      },
+      "meta": {
+        "annotations": {
+          "readonly": null,
+          "destructive": true,
+          "idempotent": true
+        },
+        "mcp": {
+          "public": true,
+          "annotations": {
+            "destructive": true,
+            "idempotent": true
+          }
+        },
+        "show_in_rest": true,
+        "public": false
+      }
+    }
+  }
+}

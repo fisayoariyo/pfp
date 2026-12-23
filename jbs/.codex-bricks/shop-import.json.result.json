@@ -1,0 +1,56 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"data\":{\"action\":\"apply\",\"workflow\":\"html-css-import\",\"contractVersion\":\"1\",\"postId\":235,\"savedDocumentDigest\":\"730f357c04d71473078e87b6b18a4ca295ffe351ff0bd23a274a08ac6fd746b9\",\"designSystemVersion\":0,\"designSystemSnapshotHash\":\"5a2b9a8a78278d034e3b4748b9284c00c29b4a54f14009c2446824eab0a95dbe\",\"partial\":true,\"omittedElements\":[{\"id\":\"eagtrp\",\"name\":\"code\",\"reason\":\"code_capability_required\"}],\"plan\":{\"placement\":\"replace\",\"elementCount\":128,\"classCreates\":0,\"variableCreates\":0},\"diagnostics\":{\"warningCount\":1,\"errorCount\":0,\"requiresAcknowledgement\":false},\"render\":{\"elementCount\":128,\"hasResponsiveCss\":false,\"cssSyntaxBalanced\":true},\"committed\":true,\"transactionState\":\"committed\",\"revisionId\":null,\"autoApplied\":true,\"nextAction\":\"committed\",\"facadeRequestDigest\":\"e0d78fe574e8d20a1ec8207603ccffc16ef98c3b0f31a763479c9933b9c55567\",\"responseFormat\":\"summary\"}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "success": true,
+      "data": {
+        "action": "apply",
+        "workflow": "html-css-import",
+        "contractVersion": "1",
+        "postId": 235,
+        "savedDocumentDigest": "730f357c04d71473078e87b6b18a4ca295ffe351ff0bd23a274a08ac6fd746b9",
+        "designSystemVersion": 0,
+        "designSystemSnapshotHash": "5a2b9a8a78278d034e3b4748b9284c00c29b4a54f14009c2446824eab0a95dbe",
+        "partial": true,
+        "omittedElements": [
+          {
+            "id": "eagtrp",
+            "name": "code",
+            "reason": "code_capability_required"
+          }
+        ],
+        "plan": {
+          "placement": "replace",
+          "elementCount": 128,
+          "classCreates": 0,
+          "variableCreates": 0
+        },
+        "diagnostics": {
+          "warningCount": 1,
+          "errorCount": 0,
+          "requiresAcknowledgement": false
+        },
+        "render": {
+          "elementCount": 128,
+          "hasResponsiveCss": false,
+          "cssSyntaxBalanced": true
+        },
+        "committed": true,
+        "transactionState": "committed",
+        "revisionId": null,
+        "autoApplied": true,
+        "nextAction": "committed",
+        "facadeRequestDigest": "e0d78fe574e8d20a1ec8207603ccffc16ef98c3b0f31a763479c9933b9c55567",
+        "responseFormat": "summary"
+      }
+    }
+  }
+}

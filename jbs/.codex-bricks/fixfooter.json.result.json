@@ -1,0 +1,23 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"data\":{\"settings\":{\"headerDisabled\":true,\"footerDisabled\":true},\"postId\":226}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "success": true,
+      "data": {
+        "settings": {
+          "headerDisabled": true,
+          "footerDisabled": true
+        },
+        "postId": 226
+      }
+    }
+  }
+}

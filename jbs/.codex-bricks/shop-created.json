@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"data\":{\"postId\":235,\"title\":\"Forma \\u2014 Objects for Everyday Living\",\"slug\":\"forma-shop\",\"postType\":\"page\",\"status\":\"publish\",\"editUrl\":\"https:\\/\\/staging.jasetui.org\\/wp-admin\\/post.php?post=235&action=edit\",\"builderUrl\":\"https:\\/\\/staging.jasetui.org\\/forma-shop\\/?bricks=run\",\"permalink\":\"https:\\/\\/staging.jasetui.org\\/forma-shop\\/\",\"revisionId\":null}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "success": true,
+      "data": {
+        "postId": 235,
+        "title": "Forma — Objects for Everyday Living",
+        "slug": "forma-shop",
+        "postType": "page",
+        "status": "publish",
+        "editUrl": "https://staging.jasetui.org/wp-admin/post.php?post=235&action=edit",
+        "builderUrl": "https://staging.jasetui.org/forma-shop/?bricks=run",
+        "permalink": "https://staging.jasetui.org/forma-shop/",
+        "revisionId": null
+      }
+    }
+  }
+}

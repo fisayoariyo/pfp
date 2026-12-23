@@ -1,0 +1,5 @@
+const fs=require('fs');const f=JSON.parse(fs.readFileSync('.codex-bricks/foundation.json')).params.arguments.parameters;
+let css=f.home.css;for(const [a,b] of Object.entries({ink:'#242820',paper:'#f8f6ef',accent:'#f4a488',sage:'#e9ecdf',muted:'#74736c'}))css=css.split('var(--'+a+')').join(b);
+css+='.ob-section,.ob-hero,.ob-logos,.ob-header,.ob-footer{font-family:Arial,sans-serif;font-size:16px;color:#242820}.ob-section p,.ob-hero p{margin-top:0}.ob-header{padding:24px 0;background:#f8f6ef}.ob-footer{padding:32px 0;background:#f8f6ef}';
+const html='<section class="ob-header">'+f.header.html+'</section>'+f.home.html+'<section class="ob-footer">'+f.footer.html+'</section>';
+fs.writeFileSync('.codex-bricks/import.json',JSON.stringify({method:'tools/call',params:{name:'mcp-adapter-execute-ability',arguments:{ability_name:'bricks/commit-html-css-page-import',parameters:{postId:226,html,css,documentPurpose:'page-content',replaceExisting:false,idempotencyKey:'orbit-page-226-01',options:{create_global_classes:false,extract_variables:false,global_resource_policy:'forbid_creates'}}}}}));

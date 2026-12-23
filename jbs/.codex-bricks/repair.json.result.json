@@ -1,0 +1,25 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"data\":{\"updatedElementIds\":[\"pozza4\"],\"revisionId\":229,\"dryRun\":false,\"valid\":true,\"changed\":true}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "success": true,
+      "data": {
+        "updatedElementIds": [
+          "pozza4"
+        ],
+        "revisionId": 229,
+        "dryRun": false,
+        "valid": true,
+        "changed": true
+      }
+    }
+  }
+}

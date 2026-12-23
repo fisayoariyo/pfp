@@ -1,0 +1,1 @@
+{"method":"tools/call","params":{"name":"mcp-adapter-execute-ability","arguments":{"ability_name":"bricks/set-page-settings","parameters":{"postId":226,"settings":{"footerDisabled":true}}}}}

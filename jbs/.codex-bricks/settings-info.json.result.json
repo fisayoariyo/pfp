@@ -1,0 +1,68 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"name\":\"bricks\\/get-page-settings\",\"label\":\"Get page settings\",\"description\":\"Page settings for a post (SEO, body classes, header\\/footer disable, custom CSS, etc.).\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"postId\":{\"type\":\"integer\",\"description\":\"Post, page, or template ID. The primary identifier; prefer this whenever it is known.\"},\"slug\":{\"type\":\"string\",\"description\":\"Post slug. Alternative to postId.\"},\"path\":{\"type\":\"string\",\"description\":\"Hierarchical path like \\\"parent\\/child\\\". Alternative to postId for nested pages.\"},\"title\":{\"type\":\"string\",\"description\":\"Exact post title. Alternative to `postId`; ambiguous when multiple posts share the same title.\"}},\"additionalProperties\":false,\"default\":{}},\"output_schema\":{\"type\":\"object\",\"properties\":{\"settings\":{\"type\":\"object\"},\"postId\":{\"type\":\"integer\"}}},\"meta\":{\"annotations\":{\"readonly\":true,\"destructive\":false,\"idempotent\":null},\"mcp\":{\"public\":true,\"annotations\":{\"readonly\":true,\"destructive\":false}},\"show_in_rest\":true,\"public\":false}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "name": "bricks/get-page-settings",
+      "label": "Get page settings",
+      "description": "Page settings for a post (SEO, body classes, header/footer disable, custom CSS, etc.).",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "postId": {
+            "type": "integer",
+            "description": "Post, page, or template ID. The primary identifier; prefer this whenever it is known."
+          },
+          "slug": {
+            "type": "string",
+            "description": "Post slug. Alternative to postId."
+          },
+          "path": {
+            "type": "string",
+            "description": "Hierarchical path like \"parent/child\". Alternative to postId for nested pages."
+          },
+          "title": {
+            "type": "string",
+            "description": "Exact post title. Alternative to `postId`; ambiguous when multiple posts share the same title."
+          }
+        },
+        "additionalProperties": false,
+        "default": {}
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "settings": {
+            "type": "object"
+          },
+          "postId": {
+            "type": "integer"
+          }
+        }
+      },
+      "meta": {
+        "annotations": {
+          "readonly": true,
+          "destructive": false,
+          "idempotent": null
+        },
+        "mcp": {
+          "public": true,
+          "annotations": {
+            "readonly": true,
+            "destructive": false
+          }
+        },
+        "show_in_rest": true,
+        "public": false
+      }
+    }
+  }
+}

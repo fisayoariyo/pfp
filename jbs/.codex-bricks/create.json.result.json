@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"data\":{\"postId\":226,\"title\":\"Orbit \\u2014 SaaS Portfolio\",\"slug\":\"orbit-saas\",\"postType\":\"page\",\"status\":\"publish\",\"editUrl\":\"https:\\/\\/staging.jasetui.org\\/wp-admin\\/post.php?post=226&action=edit\",\"builderUrl\":\"https:\\/\\/staging.jasetui.org\\/orbit-saas\\/?bricks=run\",\"permalink\":\"https:\\/\\/staging.jasetui.org\\/orbit-saas\\/\",\"revisionId\":null}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "success": true,
+      "data": {
+        "postId": 226,
+        "title": "Orbit — SaaS Portfolio",
+        "slug": "orbit-saas",
+        "postType": "page",
+        "status": "publish",
+        "editUrl": "https://staging.jasetui.org/wp-admin/post.php?post=226&action=edit",
+        "builderUrl": "https://staging.jasetui.org/orbit-saas/?bricks=run",
+        "permalink": "https://staging.jasetui.org/orbit-saas/",
+        "revisionId": null
+      }
+    }
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"name\":\"bricks\\/commit-html-css-page-import\",\"label\":\"Commit HTML\\/CSS page import\",\"description\":\"First and only call for a known empty page or template body. Submit sibling page sections without a main wrapper or site-wide header\\/footer landmarks, documentPurpose=page-content, responsive CSS, replaceExisting=false, native-only policies when required, and one stable idempotency key. Use documentPurpose=migration only to preserve an external fragment. Clean commits return a compact authoritative summary by default; warning-bearing candidates retain the full frozen review payload for explicit apply.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"postId\":{\"type\":\"integer\",\"description\":\"Post, page, or template ID. The primary identifier; prefer this whenever it is known.\"},\"slug\":{\"type\":\"string\",\"description\":\"Post slug. Alternative to postId.\"},\"path\":{\"type\":\"string\",\"description\":\"Hierarchical path like \\\"parent\\/child\\\". Alternative to postId for nested pages.\"},\"title\":{\"type\":\"string\",\"description\":\"Exact post title. Alternative to `postId`; ambiguous when multiple posts share the same title.\"},\"html\":{\"type\":\"string\",\"description\":\"Authoritative semantic HTML to compile and freeze. Use class=\\\"brxe-block\\\" for a native Block, class=\\\"brxe-container\\\" for a native Container, class=\\\"brxe-button\\\" on linked native Buttons, and stable IDs for one-off native CSS targeting.\"},\"css\":{\"type\":\"string\",\"description\":\"CSS source paired with the HTML file. Include this field whenever the brief has responsive behavior; prefer stable ID selectors and explicit media queries so declarations map to native settings. On sites using default Bricks breakpoints, mobile portrait is max-width: 478px; read design context first when the site has custom breakpoints.\"},\"documentPurpose\":{\"type\":\"string\",\"enum\":[\"page-content\",\"template-content\",\"migration\"],\"default\":\"page-content\",\"description\":\"How Bricks should interpret the source document. Use page-content for a page body and template-content for the inside of a Bricks template; omit landmarks Bricks supplies automatically. Use migration only when preserving an external document fragment exactly.\"},\"options\":{\"type\":\"object\",\"description\":\"HTML\\/CSS converter and fail-closed import policy options.\",\"properties\":{\"create_global_classes\":{\"type\":\"boolean\",\"description\":\"Whether CSS class selectors may become Bricks global classes. Default true.\"},\"extract_variables\":{\"type\":\"boolean\",\"description\":\"Whether :root custom properties may become Bricks global variables. Default true.\"},\"source_root_font_size_px\":{\"type\":\"number\",\"exclusiveMinimum\":0,\"description\":\"Source root font size for rem normalization. Requires target_root_font_size_px.\"},\"target_root_font_size_px\":{\"type\":\"number\",\"exclusiveMinimum\":0,\"description\":\"Target Bricks root font size for rem normalization. Requires source_root_font_size_px.\"},\"preserve_html_defaults\":{\"type\":\"boolean\",\"description\":\"Preserve deterministic semantic HTML defaults as scoped custom CSS. Defaults to false for page-content and true for migration; set explicitly when the source relies on browser defaults.\"},\"custom_css_policy\":{\"type\":\"string\",\"enum\":[\"allow\",\"forbid\"],\"description\":\"Set forbid to reject any candidate containing a Code element or non-empty _cssCustom setting.\"},\"global_resource_policy\":{\"type\":\"string\",\"enum\":[\"allow\",\"forbid_creates\"],\"description\":\"Set forbid_creates to reject candidates that would create global classes or variables.\"}},\"additionalProperties\":false},\"expectedDocumentDigest\":{\"type\":\"string\",\"description\":\"Optional SHA-256 digest from an earlier read. Preview rejects stale callers and otherwise binds the current page digest into the candidate.\"},\"replaceExisting\":{\"type\":\"boolean\",\"description\":\"Pass false explicitly for a known empty target. Required true only when intentionally replacing a non-empty page or template area.\"},\"idempotencyKey\":{\"type\":\"string\",\"maxLength\":128,\"description\":\"Stable key for this exact intended import. Exact retries resume or return the original durable result.\"},\"responseFormat\":{\"type\":\"string\",\"enum\":[\"summary\",\"detailed\"],\"default\":\"summary\",\"description\":\"Return a compact authoritative summary after a warning-free commit. Warning-bearing previews always retain the details required for review.\"}},\"required\":[\"html\",\"idempotencyKey\"],\"additionalProperties\":false,\"default\":{}},\"output_schema\":{\"type\":\"object\",\"properties\":{\"action\":{\"type\":\"string\"},\"workflow\":{\"type\":\"string\"},\"contractVersion\":{\"type\":\"string\"},\"postId\":{\"type\":\"integer\"},\"previewToken\":{\"type\":[\"string\",\"null\"]},\"expiresAt\":{\"type\":[\"integer\",\"null\"]},\"candidateDigest\":{\"type\":\"string\"},\"expectedDocumentDigest\":{\"type\":\"string\"},\"savedDocumentDigest\":{\"type\":[\"string\",\"null\"]},\"designSystemVersionBefore\":{\"type\":\"integer\"},\"designSystemVersion\":{\"type\":\"integer\"},\"designSystemSnapshotBefore\":{\"type\":\"object\"},\"designSystemSnapshot\":{\"type\":\"object\"},\"plan\":{\"type\":\"object\"},\"partial\":{\"type\":\"boolean\",\"description\":\"Whether restricted elements were omitted from the imported content.\"},\"omittedElements\":{\"type\":\"array\",\"description\":\"Omitted element IDs and types with permission reason codes. Source code is not returned.\",\"items\":{\"type\":\"object\",\"required\":[\"id\",\"name\",\"reason\"],\"properties\":{\"id\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"},\"reason\":{\"type\":\"string\"}}}},\"diagnostics\":{\"type\":\"object\"},\"render\":{\"type\":\"object\"},\"committed\":{\"type\":\"boolean\"},\"transactionState\":{\"type\":\"string\"},\"revisionId\":{\"type\":[\"integer\",\"null\"]},\"journalId\":{\"type\":[\"string\",\"null\"]},\"autoApplied\":{\"type\":\"boolean\"},\"nextAction\":{\"type\":\"string\"},\"facadeRequestDigest\":{\"type\":\"string\"},\"responseFormat\":{\"type\":\"string\"},\"designSystemSnapshotHash\":{\"type\":\"string\"},\"routes\":{\"type\":\"object\"}}},\"meta\":{\"annotations\":{\"readonly\":null,\"destructive\":true,\"idempotent\":true},\"mcp\":{\"public\":true,\"annotations\":{\"destructive\":true,\"idempotent\":true}},\"show_in_rest\":true,\"public\":false}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "name": "bricks/commit-html-css-page-import",
+      "label": "Commit HTML/CSS page import",
+      "description": "First and only call for a known empty page or template body. Submit sibling page sections without a main wrapper or site-wide header/footer landmarks, documentPurpose=page-content, responsive CSS, replaceExisting=false, native-only policies when required, and one stable idempotency key. Use documentPurpose=migration only to preserve an external fragment. Clean commits return a compact authoritative summary by default; warning-bearing candidates retain the full frozen review payload for explicit apply.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "postId": {
+            "type": "integer",
+            "description": "Post, page, or template ID. The primary identifier; prefer this whenever it is known."
+          },
+          "slug": {
+            "type": "string",
+            "description": "Post slug. Alternative to postId."
+          },
+          "path": {
+            "type": "string",
+            "description": "Hierarchical path like \"parent/child\". Alternative to postId for nested pages."
+          },
+          "title": {
+            "type": "string",
+            "description": "Exact post title. Alternative to `postId`; ambiguous when multiple posts share the same title."
+          },
+          "html": {
+            "type": "string",
+            "description": "Authoritative semantic HTML to compile and freeze. Use class=\"brxe-block\" for a native Block, class=\"brxe-container\" for a native Container, class=\"brxe-button\" on linked native Buttons, and stable IDs for one-off native CSS targeting."
+          },
+          "css": {
+            "type": "string",
+            "description": "CSS source paired with the HTML file. Include this field whenever the brief has responsive behavior; prefer stable ID selectors and explicit media queries so declarations map to native settings. On sites using default Bricks breakpoints, mobile portrait is max-width: 478px; read design context first when the site has custom breakpoints."
+          },
+          "documentPurpose": {
+            "type": "string",
+            "enum": [
+              "page-content",
+              "template-content",
+              "migration"
+            ],
+            "default": "page-content",
+            "description": "How Bricks should interpret the source document. Use page-content for a page body and template-content for the inside of a Bricks template; omit landmarks Bricks supplies automatically. Use migration only when preserving an external document fragment exactly."
+          },
+          "options": {
+            "type": "object",
+            "description": "HTML/CSS converter and fail-closed import policy options.",
+            "properties": {
+              "create_global_classes": {
+                "type": "boolean",
+                "description": "Whether CSS class selectors may become Bricks global classes. Default true."
+              },
+              "extract_variables": {
+                "type": "boolean",
+                "description": "Whether :root custom properties may become Bricks global variables. Default true."
+              },
+              "source_root_font_size_px": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "description": "Source root font size for rem normalization. Requires target_root_font_size_px."
+              },
+              "target_root_font_size_px": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "description": "Target Bricks root font size for rem normalization. Requires source_root_font_size_px."
+              },
+              "preserve_html_defaults": {
+                "type": "boolean",
+                "description": "Preserve deterministic semantic HTML defaults as scoped custom CSS. Defaults to false for page-content and true for migration; set explicitly when the source relies on browser defaults."
+              },
+              "custom_css_policy": {
+                "type": "string",
+                "enum": [
+                  "allow",
+                  "forbid"
+                ],
+                "description": "Set forbid to reject any candidate containing a Code element or non-empty _cssCustom setting."
+              },
+              "global_resource_policy": {
+                "type": "string",
+                "enum": [
+                  "allow",
+                  "forbid_creates"
+                ],
+                "description": "Set forbid_creates to reject candidates that would create global classes or variables."
+              }
+            },
+            "additionalProperties": false
+          },
+          "expectedDocumentDigest": {
+            "type": "string",
+            "description": "Optional SHA-256 digest from an earlier read. Preview rejects stale callers and otherwise binds the current page digest into the candidate."
+          },
+          "replaceExisting": {
+            "type": "boolean",
+            "description": "Pass false explicitly for a known empty target. Required true only when intentionally replacing a non-empty page or template area."
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "maxLength": 128,
+            "description": "Stable key for this exact intended import. Exact retries resume or return the original durable result."
+          },
+          "responseFormat": {
+            "type": "string",
+            "enum": [
+              "summary",
+              "detailed"
+            ],
+            "default": "summary",
+            "description": "Return a compact authoritative summary after a warning-free commit. Warning-bearing previews always retain the details required for review."
+          }
+        },
+        "required": [
+          "html",
+          "idempotencyKey"
+        ],
+        "additionalProperties": false,
+        "default": {}
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "workflow": {
+            "type": "string"
+          },
+          "contractVersion": {
+            "type": "string"
+          },
+          "postId": {
+            "type": "integer"
+          },
+          "previewToken": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "expiresAt": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "candidateDigest": {
+            "type": "string"
+          },
+          "expectedDocumentDigest": {
+            "type": "string"
+          },
+          "savedDocumentDigest": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "designSystemVersionBefore": {
+            "type": "integer"
+          },
+          "designSystemVersion": {
+            "type": "integer"
+          },
+          "designSystemSnapshotBefore": {
+            "type": "object"
+          },
+          "designSystemSnapshot": {
+            "type": "object"
+          },
+          "plan": {
+            "type": "object"
+          },
+          "partial": {
+            "type": "boolean",
+            "description": "Whether restricted elements were omitted from the imported content."
+          },
+          "omittedElements": {
+            "type": "array",
+            "description": "Omitted element IDs and types with permission reason codes. Source code is not returned.",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "reason"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "diagnostics": {
+            "type": "object"
+          },
+          "render": {
+            "type": "object"
+          },
+          "committed": {
+            "type": "boolean"
+          },
+          "transactionState": {
+            "type": "string"
+          },
+          "revisionId": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "journalId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "autoApplied": {
+            "type": "boolean"
+          },
+          "nextAction": {
+            "type": "string"
+          },
+          "facadeRequestDigest": {
+            "type": "string"
+          },
+          "responseFormat": {
+            "type": "string"
+          },
+          "designSystemSnapshotHash": {
+            "type": "string"
+          },
+          "routes": {
+            "type": "object"
+          }
+        }
+      },
+      "meta": {
+        "annotations": {
+          "readonly": null,
+          "destructive": true,
+          "idempotent": true
+        },
+        "mcp": {
+          "public": true,
+          "annotations": {
+            "destructive": true,
+            "idempotent": true
+          }
+        },
+        "show_in_rest": true,
+        "public": false
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+const fs=require('fs');fs.writeFileSync('.codex-bricks/current.json',JSON.stringify({method:'tools/call',params:{name:process.argv[2]==='info'?'mcp-adapter-get-ability-info':'mcp-adapter-execute-ability',arguments:process.argv[2]==='info'?{ability_name:process.argv[3]}:{ability_name:process.argv[2],parameters:JSON.parse(process.argv[3]||'{}')}}}));

@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"data\":{\"postId\":232,\"title\":\"Serein \\u2014 Seasonal Dining\",\"slug\":\"serein-dining\",\"postType\":\"page\",\"status\":\"publish\",\"editUrl\":\"https:\\/\\/staging.jasetui.org\\/wp-admin\\/post.php?post=232&action=edit\",\"builderUrl\":\"https:\\/\\/staging.jasetui.org\\/serein-dining\\/?bricks=run\",\"permalink\":\"https:\\/\\/staging.jasetui.org\\/serein-dining\\/\",\"revisionId\":null}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "success": true,
+      "data": {
+        "postId": 232,
+        "title": "Serein — Seasonal Dining",
+        "slug": "serein-dining",
+        "postType": "page",
+        "status": "publish",
+        "editUrl": "https://staging.jasetui.org/wp-admin/post.php?post=232&action=edit",
+        "builderUrl": "https://staging.jasetui.org/serein-dining/?bricks=run",
+        "permalink": "https://staging.jasetui.org/serein-dining/",
+        "revisionId": null
+      }
+    }
+  }
+}

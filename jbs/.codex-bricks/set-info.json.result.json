@@ -1,0 +1,75 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"name\":\"bricks\\/set-page-settings\",\"label\":\"Set page settings\",\"description\":\"Set page settings via partial merge. Only provided keys are updated.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"postId\":{\"type\":\"integer\",\"description\":\"Post, page, or template ID. The primary identifier; prefer this whenever it is known.\"},\"slug\":{\"type\":\"string\",\"description\":\"Post slug. Alternative to postId.\"},\"path\":{\"type\":\"string\",\"description\":\"Hierarchical path like \\\"parent\\/child\\\". Alternative to postId for nested pages.\"},\"title\":{\"type\":\"string\",\"description\":\"Exact post title. Alternative to `postId`; ambiguous when multiple posts share the same title.\"},\"settings\":{\"type\":\"object\",\"description\":\"Settings to merge. Only provided keys are updated.\"}},\"required\":[\"settings\"],\"additionalProperties\":false,\"default\":{}},\"output_schema\":{\"type\":\"object\",\"properties\":{\"settings\":{\"type\":\"object\"},\"postId\":{\"type\":\"integer\"}}},\"meta\":{\"annotations\":{\"readonly\":null,\"destructive\":false,\"idempotent\":true},\"mcp\":{\"public\":true,\"annotations\":{\"idempotent\":true,\"destructive\":false}},\"show_in_rest\":true,\"public\":false}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "name": "bricks/set-page-settings",
+      "label": "Set page settings",
+      "description": "Set page settings via partial merge. Only provided keys are updated.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "postId": {
+            "type": "integer",
+            "description": "Post, page, or template ID. The primary identifier; prefer this whenever it is known."
+          },
+          "slug": {
+            "type": "string",
+            "description": "Post slug. Alternative to postId."
+          },
+          "path": {
+            "type": "string",
+            "description": "Hierarchical path like \"parent/child\". Alternative to postId for nested pages."
+          },
+          "title": {
+            "type": "string",
+            "description": "Exact post title. Alternative to `postId`; ambiguous when multiple posts share the same title."
+          },
+          "settings": {
+            "type": "object",
+            "description": "Settings to merge. Only provided keys are updated."
+          }
+        },
+        "required": [
+          "settings"
+        ],
+        "additionalProperties": false,
+        "default": {}
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "settings": {
+            "type": "object"
+          },
+          "postId": {
+            "type": "integer"
+          }
+        }
+      },
+      "meta": {
+        "annotations": {
+          "readonly": null,
+          "destructive": false,
+          "idempotent": true
+        },
+        "mcp": {
+          "public": true,
+          "annotations": {
+            "idempotent": true,
+            "destructive": false
+          }
+        },
+        "show_in_rest": true,
+        "public": false
+      }
+    }
+  }
+}

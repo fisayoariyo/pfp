@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"data\":{\"postId\":231,\"title\":\"Pulse \\u2014 Product Analytics\",\"slug\":\"pulse-analytics\",\"postType\":\"page\",\"status\":\"publish\",\"editUrl\":\"https:\\/\\/staging.jasetui.org\\/wp-admin\\/post.php?post=231&action=edit\",\"builderUrl\":\"https:\\/\\/staging.jasetui.org\\/pulse-analytics\\/?bricks=run\",\"permalink\":\"https:\\/\\/staging.jasetui.org\\/pulse-analytics\\/\",\"revisionId\":null}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "success": true,
+      "data": {
+        "postId": 231,
+        "title": "Pulse — Product Analytics",
+        "slug": "pulse-analytics",
+        "postType": "page",
+        "status": "publish",
+        "editUrl": "https://staging.jasetui.org/wp-admin/post.php?post=231&action=edit",
+        "builderUrl": "https://staging.jasetui.org/pulse-analytics/?bricks=run",
+        "permalink": "https://staging.jasetui.org/pulse-analytics/",
+        "revisionId": null
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"data\":{\"updatedElementIds\":[\"vr4xzc\",\"2nwxe2\",\"2ad0hc\",\"r4ocgu\"],\"revisionId\":230,\"dryRun\":false,\"valid\":true,\"changed\":true}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "success": true,
+      "data": {
+        "updatedElementIds": [
+          "vr4xzc",
+          "2nwxe2",
+          "2ad0hc",
+          "r4ocgu"
+        ],
+        "revisionId": 230,
+        "dryRun": false,
+        "valid": true,
+        "changed": true
+      }
+    }
+  }
+}

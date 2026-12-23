@@ -1,0 +1,32 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"data\":{\"updatedElementIds\":[\"9pcuxl\",\"cais6v\",\"bkca1r\",\"ziyqaz\",\"7tu6db\",\"mzgjai\",\"5kmorw\",\"a1abwr\"],\"revisionId\":238,\"dryRun\":false,\"valid\":true,\"changed\":true}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "success": true,
+      "data": {
+        "updatedElementIds": [
+          "9pcuxl",
+          "cais6v",
+          "bkca1r",
+          "ziyqaz",
+          "7tu6db",
+          "mzgjai",
+          "5kmorw",
+          "a1abwr"
+        ],
+        "revisionId": 238,
+        "dryRun": false,
+        "valid": true,
+        "changed": true
+      }
+    }
+  }
+}

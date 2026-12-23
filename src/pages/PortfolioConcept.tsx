@@ -6,7 +6,8 @@ import { type WritingPiece } from '../data/writing'
 import { NoteDiscussion } from './NoteDiscussion'
 import './portfolio-concept.css'
 
-const selected = projects.filter((project) => !project.liveUrl?.includes('localhost')).slice(0, 6)
+const selected = ['dotcharis-consult', 'bshp-portfolio', 'hfei-cropex', 'orbit-saas', 'serein-dining', 'forma-shop']
+  .flatMap((slug) => projects.filter((project) => project.slug === slug))
 
 function Arrow({ diagonal = false }: { diagonal?: boolean }) {
   return <span aria-hidden="true" className="concept-arrow">{diagonal ? '↗' : '→'}</span>
