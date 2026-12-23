@@ -63,11 +63,11 @@ embedded video service. Review requests and private attachments at
 `/studio/inbox` after signing in as an admin. Email alerts require the Resend
 variables above. Redeploy after adding environment variables or code.
 
-To offer self-service booking, create an appointment schedule in Google
+Self-service booking uses the configured Google Calendar booking link by
+default. To change it, create an appointment schedule in Google
 Calendar with Google Meet, or a Cal.com event with Google Meet. Copy the
 public booking page URL into the Vercel variable `VITE_BOOKING_URL` and
-redeploy. The contact page then displays a booking link. Without it, visitors
-can still request a call through the form.
+redeploy. Visitors can also request a call through the form.
 
 ## Local development
 

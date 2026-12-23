@@ -9,7 +9,7 @@ type Intent = 'Project inquiry' | 'Video call request'
 const budgets = ['Under ₦250,000', '₦250,000–₦500,000', '₦500,000–₦1,000,000', '₦1,000,000+', 'Under $500', '$500–$1,500', '$1,500–$3,000', '$3,000+']
 const bookingUrl = (() => {
   try {
-    const url = new URL(import.meta.env.VITE_BOOKING_URL || '')
+    const url = new URL(import.meta.env.VITE_BOOKING_URL || 'https://calendar.app.google/ftoXd4LUz2NrqZBb8')
     return url.protocol === 'https:' ? url.href : ''
   } catch { return '' }
 })()
