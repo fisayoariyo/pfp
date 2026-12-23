@@ -11,6 +11,10 @@ two, run only `auth.sql`. The optional `notes-seed.sql` imports sample writing.
 The old custom reader tables remain private. Their accounts and comments do
 not automatically migrate to Supabase Auth.
 
+For the contact form and studio inbox, also run `supabase/contact.sql`.
+It creates the private attachment bucket and inquiry table. Run it after
+`community.sql`, which supplies the contact rate limiter.
+
 ## Vercel environment variables
 
 Set these under Project Settings → Environment Variables for Production.
@@ -22,6 +26,7 @@ Set these under Project Settings → Environment Variables for Production.
 - `COMMUNITY_SECRET` — random 32+ character secret for unsubscribe links
 - `RESEND_API_KEY` and `EMAIL_FROM` — Resend key and verified sender
 - `CRON_SECRET` — separate random secret for the notification worker
+- `CONTACT_EMAIL` — optional inbox notification address, defaults to `fisayomiariyo@gmail.com`
 
 Remove `NOTES_EDITOR_PASSWORD` if previously configured. Never expose the
 secret key or other secrets through public variables. Redeploy after changes.
@@ -49,6 +54,14 @@ Publishing a new piece queues emails for opted-in readers. Editing a published
 piece does not send another notification. A daily Vercel cron retries queued
 deliveries, with up to 20 jobs per run. For larger audiences, adjust the
 schedule and batch size for your hosting plan and monitor pending jobs.
+
+## Contact requests
+
+Visitors can send a project inquiry or request a video call at `/contact`.
+Call requests are arranged manually by replying to the visitor. There is no
+embedded video service. Review requests and private attachments at
+`/studio/inbox` after signing in as an admin. Email alerts require the Resend
+variables above. Redeploy after adding environment variables or code.
 
 ## Local development
 

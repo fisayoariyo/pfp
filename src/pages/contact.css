@@ -1,0 +1,30 @@
+.contact-page { max-width: 1100px; margin: 0 auto; }
+.contact-layout { display: grid; grid-template-columns: minmax(180px, 0.8fr) minmax(0, 1.5fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.contact-side { display: grid; gap: 0.8rem; }
+.contact-side a, .contact-inbox a { text-decoration: underline; text-underline-offset: 0.25em; overflow-wrap: anywhere; }
+.contact-side p, .contact-form small, .contact-voice small { color: var(--muted); }
+.contact-form, .contact-form label, .contact-voice { display: grid; gap: 0.65rem; }
+.contact-form { gap: 1.35rem; }
+.contact-form label, .contact-label, .contact-intents legend { font-weight: 600; }
+.contact-form small, .contact-voice small { font-size: 0.8rem; font-weight: 400; }
+.contact-form input:not([type="file"]), .contact-form select, .contact-form textarea {
+  width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 0.7rem;
+  padding: 0.8rem 1rem; color: var(--ink); background: white; font: inherit;
+}
+.contact-form textarea { resize: vertical; }
+.contact-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.contact-intents { display: flex; flex-wrap: wrap; gap: 0.65rem; border: 0; padding: 0; }
+.contact-intents legend { margin-bottom: 0.65rem; }
+.contact-intents button, .contact-outline { border: 1px solid var(--line); border-radius: 999px; padding: 0.65rem 1rem; background: transparent; color: var(--ink); cursor: pointer; font: inherit; }
+.contact-intents button[aria-pressed="true"] { background: var(--ink); color: white; border-color: var(--ink); }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; }
+.contact-plain { background: none; border: 0; text-decoration: underline; cursor: pointer; color: var(--ink); }
+.contact-voice audio { width: 100%; }
+.contact-form .concept-button { justify-self: start; }
+.contact-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.contact-inbox article { display: grid; justify-items: start; gap: 0.6rem; padding: 1.5rem 0; border-top: 1px solid var(--line); }
+.contact-inbox h2 { font-size: 1.7rem; font-weight: 600; }
+.contact-message { white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+  .contact-layout, .contact-pair { grid-template-columns: 1fr; }
+}

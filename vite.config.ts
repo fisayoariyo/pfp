@@ -5,6 +5,7 @@ import { copyFileSync, existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { handleNotesRequest } from './server/notes-api.mjs'
 import { handleCommunityRequest } from './server/community-api.mjs'
+import { handleContactRequest } from './server/contact-api.mjs'
 
 /** GitHub Pages: serve the SPA for /work, /about, etc. on refresh/direct links */
 function spaFallback(): Plugin {
@@ -25,6 +26,7 @@ function notesApi(env: Record<string, string>): Plugin {
       server.middlewares.use((req, res, next) => {
         const path = req.url?.split('?')[0]
         if (path === '/api/community') return void handleCommunityRequest(req, res, { development: true, env })
+        if (path === '/api/contact') return void handleContactRequest(req, res, { env })
         if (path === '/api/notes') return void handleNotesRequest(req, res, { development: true, env })
         next()
       })
@@ -33,6 +35,7 @@ function notesApi(env: Record<string, string>): Plugin {
       server.middlewares.use((req, res, next) => {
         const path = req.url?.split('?')[0]
         if (path === '/api/community') return void handleCommunityRequest(req, res, { development: true, env })
+        if (path === '/api/contact') return void handleContactRequest(req, res, { env })
         if (path === '/api/notes') return void handleNotesRequest(req, res, { development: true, env })
         next()
       })

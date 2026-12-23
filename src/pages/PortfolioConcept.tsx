@@ -24,7 +24,7 @@ function ConceptHeader() {
         <Link to="/work">Work</Link>
         <Link to="/about">About</Link>
         <Link to="/notes">Notes</Link>
-        <Link className="concept-nav__contact" to="/#get-in-touch">Contact <Arrow diagonal /></Link>
+        <Link className="concept-nav__contact" to="/contact">Contact <Arrow diagonal /></Link>
       </nav>
     </header>
   )
@@ -79,7 +79,7 @@ function ConceptContact() {
       <div className="concept-contact__intro">
         <span className="concept-kicker">Get in touch</span>
         <h2>Have a project<br />in mind?</h2>
-        <a className="concept-contact__email" href="mailto:fisayomiariyo@gmail.com">Email me <Arrow diagonal /></a>
+        <Link className="concept-contact__email" to="/contact">Start a conversation <Arrow diagonal /></Link>
       </div>
       <div className="concept-contact__links">
         <button type="button" onClick={copy}>{copied ? 'Email copied' : 'Copy email'}</button>
@@ -389,6 +389,7 @@ export function PortfolioStudio() {
       <p>Manage your drafts and published writing.</p>
       <div className="concept-desk-actions">
         <Link className="concept-button" to="/studio/write">New poem <Arrow /></Link>
+        <Link className="concept-text-link" to="/studio/inbox">Contact inbox <Arrow /></Link>
         <button className="concept-text-link" type="button" onClick={logout}>Sign out</button>
       </div>
     </div>
