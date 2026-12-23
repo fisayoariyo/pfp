@@ -1,0 +1,1599 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"data\":{\"elements\":[{\"id\":\"9pcuxl\",\"name\":\"section\",\"parent\":0,\"settings\":{\"_cssClasses\":\"fm-announcement\",\"_attributes\":[{\"id\":\"7gmrk5\",\"name\":\"data-bricks-import-scope-9pcuxl\",\"value\":\"\"}],\"_cssCustom\":\"body.page-id-235 .fm-wrap{width:100%;max-width:1320px;padding:0 40px;margin:0 auto}body.page-id-235 .fm-row{display:flex;align-items:center;justify-content:space-between;gap:28px;width:100%}body.page-id-235 .fm-announcement{background:#292d23;color:#fff;padding:12px 0;text-align:center}body.page-id-235 .fm-announcement p{font:10px\\/1.5 Arial,sans-serif;letter-spacing:1.6px;margin:0}body.page-id-235 .fm-nav{padding:23px 0;background:#fffdf8;border-bottom:1px solid #dfdfd5}body.page-id-235 .fm-logo{font:bold 49px\\/.9 Arial,sans-serif;letter-spacing:-4px;color:#292d23;text-decoration:none}body.page-id-235 .fm-logo span{font:12px Arial,sans-serif;vertical-align:top;letter-spacing:0;padding-left:5px}body.page-id-235 .fm-links{display:flex;gap:35px;align-items:center;font:13px Arial,sans-serif}body.page-id-235 .fm-links a{color:#292d23;text-decoration:none}body.page-id-235 .fm-bag{border-bottom:1px solid #292d23;padding-bottom:5px}body.page-id-235 .fm-hero{padding:38px 0 52px;background:#fffdf8}body.page-id-235 .fm-herogrid{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:35px;align-items:stretch}body.page-id-235 .fm-herocopy{padding:55px 35px 30px 0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}body.page-id-235 .fm-eyebrow{font:10px\\/1.6 Arial,sans-serif;letter-spacing:2px;margin:0 0 28px;color:#626855}body.page-id-235 .fm-hero h1{font:bold 76px\\/1.02 Arial,sans-serif;letter-spacing:-4.5px;color:#292d23;margin:0 0 25px}body.page-id-235 .fm-intro{font:17px\\/1.7 Arial,sans-serif;max-width:390px;color:#686b60;margin:0 0 28px}body.page-id-235 .fm-button{display:inline-flex;justify-content:center;align-items:center;background:#292d23;color:#fffdf8;font:bold 13px Arial,sans-serif;text-decoration:none;padding:18px 24px;border-radius:0}body.page-id-235 .fm-micro{font:11px\\/1.7 Arial,sans-serif;color:#6d7165;margin:20px 0 0}body.page-id-235 .fm-heroimage{position:relative;min-height:570px;background:#ded8c7}body.page-id-235 .fm-heroimage img{width:100%;height:100%;object-fit:cover;display:block}body.page-id-235 .fm-sticker{position:absolute;right:22px;top:22px;background:#e8ed95;border-radius:50%;width:112px;height:112px;display:flex;align-items:center;justify-content:center;text-align:center;font:bold 11px\\/1.5 Arial,sans-serif;transform:rotate(10deg);color:#292d23}body.page-id-235 .fm-imagecaption{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;background:#ece7db;padding:17px 20px;font:9px Arial,sans-serif;letter-spacing:1.3px;color:#292d23}body.page-id-235 .fm-strip{padding:25px 0;background:#e8ed95;color:#292d23}body.page-id-235 .fm-values{display:flex;width:100%;align-items:center;justify-content:space-around;gap:20px}body.page-id-235 .fm-values p{font:15px Arial,sans-serif;margin:0}body.page-id-235 .fm-values span{font-size:25px}body.page-id-235 .fm-shop{padding:85px 0;background:#fffdf8;color:#292d23}body.page-id-235 .fm-sectionhead{align-items:flex-end;margin-bottom:38px}body.page-id-235 .fm-shop h2,body.page-id-235 .fm-story h2,body.page-id-235 .fm-demo h2{font:bold 49px\\/1.08 Arial,sans-serif;letter-spacing:-2.5px;margin:0;color:inherit}body.page-id-235 .fm-description{font:14px\\/1.7 Arial,sans-serif;color:#686b60}body.page-id-235 .fm-products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;width:100%}body.page-id-235 .fm-productimage{display:block;width:100%;height:330px;background:#eeede5;position:relative;overflow:hidden}body.page-id-235 .fm-productimage img{width:100%;height:100%;object-fit:cover;transition:transform .3s}body.page-id-235 .fm-productimage:hover img{transform:scale(1.04)}body.page-id-235 .fm-badge{position:absolute;top:14px;left:14px;background:#fffdf8;padding:6px 9px;font:8px Arial,sans-serif;letter-spacing:1px;color:#292d23}body.page-id-235 .fm-plus{position:absolute;bottom:12px;right:12px;width:32px;height:32px;background:#fffdf8;display:flex;align-items:center;justify-content:center;color:#292d23}body.page-id-235 .fm-producttitle{align-items:flex-start;gap:10px;margin-top:18px}body.page-id-235 .fm-product h3{font:bold 14px\\/1.4 Arial,sans-serif;margin:0;color:#292d23}body.page-id-235 .fm-producttitle>span{font:13px\\/1.4 Arial,sans-serif;white-space:nowrap}body.page-id-235 .fm-muted{font:11px\\/1.6 Arial,sans-serif;color:#7b7e71;margin-top:5px}body.page-id-235 .fm-story{padding:70px 0;background:#e7ad91;color:#292d23}body.page-id-235 .fm-storygrid{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:80px;align-items:center}body.page-id-235 .fm-storyimage{height:540px}body.page-id-235 .fm-storyimage img{height:100%;width:100%;object-fit:cover}body.page-id-235 .fm-storycopy p:not(body.page-id-235 .fm-eyebrow){font:15px\\/1.8 Arial,sans-serif;max-width:430px;margin-top:25px}body.page-id-235 .fm-textlink{display:inline-block;color:#292d23;font:bold 12px Arial,sans-serif;text-decoration:none;border-bottom:1px solid #292d23;padding-bottom:9px;margin-top:28px}body.page-id-235 .fm-details{background:#fffdf8;padding:80px 0;color:#292d23}body.page-id-235 .fm-detailgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:65px;width:100%}body.page-id-235 .fm-detailgrid span{font:9px Arial,sans-serif;letter-spacing:1.5px;color:#767b69}body.page-id-235 .fm-detailgrid h3{font:bold 28px\\/1.15 Arial,sans-serif;letter-spacing:-1px;margin:23px 0 18px;color:#292d23}body.page-id-235 .fm-detailgrid p{font:13px\\/1.8 Arial,sans-serif;color:#686b60}body.page-id-235 .fm-demo{padding:65px 0;background:#e8ed95;color:#292d23}body.page-id-235 .fm-demo body.page-id-235 .fm-row>div{max-width:440px}body.page-id-235 .fm-demo p{font:14px\\/1.8 Arial,sans-serif;margin:0 0 25px}body.page-id-235 .fm-footer{padding:45px 0 20px;background:#292d23;color:#fffdf8}body.page-id-235 .fm-footer body.page-id-235 .fm-logo{color:#fffdf8}body.page-id-235 .fm-footer p,body.page-id-235 .fm-footer a:not(body.page-id-235 .fm-logo){font:12px\\/1.6 Arial,sans-serif;color:#c4c8b7;text-decoration:none}body.page-id-235 .fm-footerbottom{display:flex;justify-content:space-between;width:100%;border-top:1px solid #55594a;padding-top:22px;margin-top:35px}body.page-id-235 .fm-footerbottom p{font-size:10px}@media(max-width:991px){body.page-id-235 .fm-products{grid-template-columns:repeat(2,minmax(0,1fr))}body.page-id-235 .fm-hero h1{font-size:60px}body.page-id-235 .fm-herocopy{padding:30px 0}body.page-id-235 .fm-storygrid{gap:35px}body.page-id-235 .fm-detailgrid{gap:30px}}@media(max-width:767px){body.page-id-235 .fm-wrap{padding:0 20px}body.page-id-235 .fm-nav{padding:20px 0}body.page-id-235 .fm-logo{font-size:40px}body.page-id-235 .fm-links{gap:12px}body.page-id-235 .fm-links>a:not(:last-child){display:none}body.page-id-235 .fm-announcement p{font-size:8px;letter-spacing:.7px}body.page-id-235 .fm-herogrid,body.page-id-235 .fm-storygrid,body.page-id-235 .fm-detailgrid{grid-template-columns:1fr}body.page-id-235 .fm-hero{padding-top:15px}body.page-id-235 .fm-herocopy{padding:30px 0 5px}body.page-id-235 .fm-hero h1{font-size:53px;letter-spacing:-3px}body.page-id-235 .fm-intro{font-size:15px}body.page-id-235 .fm-heroimage{height:440px;min-height:0}body.page-id-235 .fm-sticker{width:90px;height:90px;font-size:9px}body.page-id-235 .fm-values{flex-wrap:wrap;gap:10px}body.page-id-235 .fm-values p{font-size:11px}body.page-id-235 .fm-values span{font-size:16px}body.page-id-235 .fm-values span:last-of-type{display:none}body.page-id-235 .fm-shop,body.page-id-235 .fm-details{padding:55px 0}body.page-id-235 .fm-sectionhead{flex-direction:column;align-items:flex-start;gap:22px}body.page-id-235 .fm-shop h2,body.page-id-235 .fm-story h2,body.page-id-235 .fm-demo h2{font-size:38px;letter-spacing:-1.8px}body.page-id-235 .fm-products{gap:25px 14px}body.page-id-235 .fm-productimage{height:230px}body.page-id-235 .fm-producttitle{flex-direction:column;gap:5px}body.page-id-235 .fm-product h3{font-size:13px}body.page-id-235 .fm-badge{font-size:7px;top:9px;left:9px;padding:5px 6px}body.page-id-235 .fm-story{padding:45px 0}body.page-id-235 .fm-storyimage{height:390px}body.page-id-235 .fm-storycopy p:not(body.page-id-235 .fm-eyebrow){font-size:14px}body.page-id-235 .fm-detailgrid{gap:40px}body.page-id-235 .fm-demo{padding:45px 0}body.page-id-235 .fm-demo>body.page-id-235 .fm-wrap>body.page-id-235 .fm-row{flex-direction:column;align-items:flex-start}body.page-id-235 .fm-footer>body.page-id-235 .fm-wrap>body.page-id-235 .fm-row,body.page-id-235 .fm-footerbottom{flex-direction:column;align-items:flex-start;gap:20px}body.page-id-235 .fm-footerbottom{gap:8px}}@media(max-width:360px){body.page-id-235 .fm-hero h1{font-size:45px}body.page-id-235 .fm-productimage{height:190px}body.page-id-235 .fm-heroimage{height:370px}}body.page-id-235{background:#fffdf8}body.page-id-235 #brx-header,body.page-id-235 #brx-footer{display:none!important}body.page-id-235 #brx-content{overflow:clip}body.page-id-235 #brx-content *{box-sizing:border-box}body.page-id-235 #brx-content .fm-wrap{width:100%;max-width:1320px;gap:0}body.page-id-235 #brx-content .fm-row{flex-direction:row;width:100%}body.page-id-235 #brx-content .fm-links{width:auto;flex-direction:row}body.page-id-235 #brx-content .fm-products>*,body.page-id-235 #brx-content .fm-herogrid>*{min-width:0}body.page-id-235 #brx-content img{display:block;max-width:100%}body.page-id-235 #brx-content .fm-heroimage{height:570px}body.page-id-235 #brx-content .fm-button{margin-bottom:0}body.page-id-235 #brx-content .fm-productimage img{height:100%}body.page-id-235 #brx-content .fm-heroimage img{height:100%}body.page-id-235 #brx-content .fm-sectionhead{margin-bottom:38px}body.page-id-235 #brx-content .fm-producttitle{margin-top:18px}body.page-id-235 #brx-content .fm-storycopy p:not(.fm-eyebrow){margin-top:25px}@media(max-width:767px){body.page-id-235 #brx-content .fm-heroimage{height:440px}body.page-id-235 #brx-content .fm-sectionhead,body.page-id-235 #brx-content .fm-producttitle,body.page-id-235 #brx-content .fm-demo>.fm-wrap>.fm-row,body.page-id-235 #brx-content .fm-footer>.fm-wrap>.fm-row{flex-direction:column;align-items:flex-start}body.page-id-235 #brx-content .fm-hero h1{font-size:clamp(42px,13vw,53px)}body.page-id-235 #brx-content .fm-sticker{width:90px;height:90px}body.page-id-235 #brx-content .fm-footerbottom{flex-direction:column}}body.page-id-235 #brx-content .fm-footer .fm-logo{color:#fffdf8}body.page-id-235 #brx-content .fm-logo{display:inline-flex;align-items:flex-start}body.page-id-235 #brx-content .fm-logo span{display:inline-block}\"},\"children\":[\"aifsd8\"]},{\"id\":\"aifsd8\",\"name\":\"container\",\"parent\":\"9pcuxl\",\"settings\":{\"_cssClasses\":\"fm-wrap\"},\"children\":[\"f1cspu\"]},{\"id\":\"f1cspu\",\"name\":\"text-basic\",\"parent\":\"aifsd8\",\"settings\":{\"tag\":\"p\",\"text\":\"GOOD THINGS FOR YOUR EVERYDAY. \\u00a0 A CONCEPT STORE BY DESIGN.\"},\"children\":[]},{\"id\":\"0t83jo\",\"name\":\"section\",\"parent\":0,\"settings\":{\"_cssClasses\":\"fm-nav\",\"_attributes\":[{\"id\":\"2b5yfz\",\"name\":\"data-bricks-import-scope-9pcuxl\",\"value\":\"\"}]},\"children\":[\"793nmr\"]},{\"id\":\"793nmr\",\"name\":\"container\",\"parent\":\"0t83jo\",\"settings\":{\"_cssClasses\":\"fm-wrap\"},\"children\":[\"zamjlr\"]},{\"id\":\"zamjlr\",\"name\":\"div\",\"parent\":\"793nmr\",\"settings\":{\"_cssClasses\":\"fm-row\"},\"children\":[\"exczu1\",\"u9gtva\"]},{\"id\":\"exczu1\",\"name\":\"div\",\"parent\":\"zamjlr\",\"settings\":{\"tag\":\"a\",\"_cssClasses\":\"fm-logo\",\"link\":{\"type\":\"external\",\"url\":\"#\"}},\"children\":[\"m8b67w\",\"1jqd0a\"]},{\"id\":\"m8b67w\",\"name\":\"text-basic\",\"parent\":\"exczu1\",\"settings\":{\"tag\":\"div\",\"text\":\"forma\"},\"children\":[]},{\"id\":\"1jqd0a\",\"name\":\"text-basic\",\"parent\":\"exczu1\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"\\u00ae\"},\"children\":[]},{\"id\":\"u9gtva\",\"name\":\"div\",\"parent\":\"zamjlr\",\"settings\":{\"_cssClasses\":\"fm-links\"},\"children\":[\"56hddu\",\"qtk8tk\",\"1y75pc\"]},{\"id\":\"56hddu\",\"name\":\"text-link\",\"parent\":\"u9gtva\",\"settings\":{\"text\":\"Shop the edit\",\"link\":{\"type\":\"external\",\"url\":\"#shop\"}},\"children\":[]},{\"id\":\"qtk8tk\",\"name\":\"text-link\",\"parent\":\"u9gtva\",\"settings\":{\"text\":\"Our approach\",\"link\":{\"type\":\"external\",\"url\":\"#story\"}},\"children\":[]},{\"id\":\"1y75pc\",\"name\":\"text-link\",\"parent\":\"u9gtva\",\"settings\":{\"_cssClasses\":\"fm-bag\",\"text\":\"Store demo \\u2197\",\"link\":{\"type\":\"external\",\"url\":\"#demo\"}},\"children\":[]},{\"id\":\"un1nvt\",\"name\":\"section\",\"parent\":0,\"settings\":{\"_cssClasses\":\"fm-hero\",\"_attributes\":[{\"id\":\"rmadav\",\"name\":\"data-bricks-import-scope-9pcuxl\",\"value\":\"\"}]},\"children\":[\"lbigiq\"]},{\"id\":\"lbigiq\",\"name\":\"container\",\"parent\":\"un1nvt\",\"settings\":{\"_cssClasses\":\"fm-wrap\"},\"children\":[\"9leuah\"]},{\"id\":\"9leuah\",\"name\":\"div\",\"parent\":\"lbigiq\",\"settings\":{\"_cssClasses\":\"fm-herogrid\"},\"children\":[\"jjsir8\",\"nq9gk2\"]},{\"id\":\"jjsir8\",\"name\":\"div\",\"parent\":\"9leuah\",\"settings\":{\"_cssClasses\":\"fm-herocopy\"},\"children\":[\"jpi3hi\",\"cais6v\",\"73ug61\",\"2eps0s\",\"9hkvwq\"]},{\"id\":\"jpi3hi\",\"name\":\"text-basic\",\"parent\":\"jjsir8\",\"settings\":{\"tag\":\"p\",\"_cssClasses\":\"fm-eyebrow\",\"text\":\"LESS ORDINARY. MORE YOU.\"},\"children\":[]},{\"id\":\"cais6v\",\"name\":\"heading\",\"parent\":\"jjsir8\",\"settings\":{\"tag\":\"h1\",\"text\":\"Make room for good things.\"},\"children\":[]},{\"id\":\"73ug61\",\"name\":\"text-basic\",\"parent\":\"jjsir8\",\"settings\":{\"tag\":\"p\",\"_cssClasses\":\"fm-intro\",\"text\":\"Thoughtful objects. Playful details. A little more personality for the place you call home.\"},\"children\":[]},{\"id\":\"2eps0s\",\"name\":\"button\",\"parent\":\"jjsir8\",\"settings\":{\"_cssClasses\":\"fm-button\",\"text\":\"Discover the collection \\u2197\",\"link\":{\"type\":\"external\",\"url\":\"#shop\"}},\"children\":[]},{\"id\":\"9hkvwq\",\"name\":\"text-basic\",\"parent\":\"jjsir8\",\"settings\":{\"tag\":\"p\",\"_cssClasses\":\"fm-micro\",\"text\":\"Considered design for everyday living.\"},\"children\":[]},{\"id\":\"nq9gk2\",\"name\":\"div\",\"parent\":\"9leuah\",\"settings\":{\"_cssClasses\":\"fm-heroimage\"},\"children\":[\"qeasr8\",\"evv6o0\",\"x94e51\"]},{\"id\":\"qeasr8\",\"name\":\"image\",\"parent\":\"nq9gk2\",\"settings\":{\"image\":{\"url\":\"https:\\/\\/images.unsplash.com\\/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85\",\"external\":true,\"filename\":\"photo-1616486338812-3dadae4b4ace\"},\"altText\":\"A bright contemporary living room with warm natural textures\"},\"children\":[]},{\"id\":\"evv6o0\",\"name\":\"div\",\"parent\":\"nq9gk2\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"_cssClasses\":\"fm-sticker\"},\"children\":[\"hufgua\",\"fm7sd6\",\"sqzthb\"]},{\"id\":\"hufgua\",\"name\":\"text-basic\",\"parent\":\"evv6o0\",\"settings\":{\"tag\":\"div\",\"text\":\"A FRESH\"},\"children\":[]},{\"id\":\"fm7sd6\",\"name\":\"text-basic\",\"parent\":\"evv6o0\",\"settings\":{\"tag\":\"div\",\"text\":\"PERSPECTIVE\"},\"children\":[]},{\"id\":\"sqzthb\",\"name\":\"text-basic\",\"parent\":\"evv6o0\",\"settings\":{\"tag\":\"div\",\"text\":\"\\u2197\"},\"children\":[]},{\"id\":\"x94e51\",\"name\":\"div\",\"parent\":\"nq9gk2\",\"settings\":{\"_cssClasses\":\"fm-imagecaption\"},\"children\":[\"sz0eiu\",\"2rip1p\"]},{\"id\":\"sz0eiu\",\"name\":\"text-basic\",\"parent\":\"x94e51\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"THE EVERYDAY COLLECTION\"},\"children\":[]},{\"id\":\"2rip1p\",\"name\":\"text-basic\",\"parent\":\"x94e51\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"01 \\u2014 04\"},\"children\":[]},{\"id\":\"q8qsqn\",\"name\":\"section\",\"parent\":0,\"settings\":{\"_cssClasses\":\"fm-strip\",\"_attributes\":[{\"id\":\"orw3f6\",\"name\":\"data-bricks-import-scope-9pcuxl\",\"value\":\"\"}]},\"children\":[\"la2mxm\"]},{\"id\":\"la2mxm\",\"name\":\"container\",\"parent\":\"q8qsqn\",\"settings\":{\"_cssClasses\":\"fm-wrap\"},\"children\":[\"plza7r\"]},{\"id\":\"plza7r\",\"name\":\"div\",\"parent\":\"la2mxm\",\"settings\":{\"_cssClasses\":\"fm-values\"},\"children\":[\"3dgax5\",\"u00q6r\",\"uu3pni\",\"sy0pvj\",\"wuz238\"]},{\"id\":\"3dgax5\",\"name\":\"text-basic\",\"parent\":\"plza7r\",\"settings\":{\"tag\":\"p\",\"text\":\"Considered materials\"},\"children\":[]},{\"id\":\"u00q6r\",\"name\":\"text-basic\",\"parent\":\"plza7r\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"\\u2733\"},\"children\":[]},{\"id\":\"uu3pni\",\"name\":\"text-basic\",\"parent\":\"plza7r\",\"settings\":{\"tag\":\"p\",\"text\":\"Made for real life\"},\"children\":[]},{\"id\":\"sy0pvj\",\"name\":\"text-basic\",\"parent\":\"plza7r\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"\\u2733\"},\"children\":[]},{\"id\":\"wuz238\",\"name\":\"text-basic\",\"parent\":\"plza7r\",\"settings\":{\"tag\":\"p\",\"text\":\"Personality included\"},\"children\":[]},{\"id\":\"35do7a\",\"name\":\"section\",\"parent\":0,\"settings\":{\"_cssId\":\"shop\",\"_cssClasses\":\"fm-shop\",\"_attributes\":[{\"id\":\"j0cn0o\",\"name\":\"data-bricks-import-scope-9pcuxl\",\"value\":\"\"}]},\"children\":[\"30l9r0\"]},{\"id\":\"30l9r0\",\"name\":\"container\",\"parent\":\"35do7a\",\"settings\":{\"_cssClasses\":\"fm-wrap\"},\"children\":[\"xmzvzf\",\"dp5bsz\",\"xseae1\"]},{\"id\":\"xmzvzf\",\"name\":\"div\",\"parent\":\"30l9r0\",\"settings\":{\"_cssClasses\":\"fm-row fm-sectionhead\"},\"children\":[\"gf8d4d\",\"mij424\"]},{\"id\":\"gf8d4d\",\"name\":\"div\",\"parent\":\"xmzvzf\",\"settings\":[],\"children\":[\"u4q5cb\",\"bkca1r\"]},{\"id\":\"u4q5cb\",\"name\":\"text-basic\",\"parent\":\"gf8d4d\",\"settings\":{\"tag\":\"p\",\"_cssClasses\":\"fm-eyebrow\",\"text\":\"THE CURATED EDIT\"},\"children\":[]},{\"id\":\"bkca1r\",\"name\":\"heading\",\"parent\":\"gf8d4d\",\"settings\":{\"tag\":\"h2\",\"text\":\"Small changes. Big good energy.\"},\"children\":[]},{\"id\":\"mij424\",\"name\":\"text-basic\",\"parent\":\"xmzvzf\",\"settings\":{\"tag\":\"p\",\"_cssClasses\":\"fm-description\",\"text\":\"Fresh finds for your favourite corners.<br>Choose something that feels like you.\"},\"children\":[]},{\"id\":\"dp5bsz\",\"name\":\"div\",\"parent\":\"30l9r0\",\"settings\":{\"_cssClasses\":\"fm-products\"},\"children\":[\"rlhksy\",\"e1g7s8\",\"l7gbt0\",\"maeq8m\"]},{\"id\":\"rlhksy\",\"name\":\"div\",\"parent\":\"dp5bsz\",\"settings\":{\"_cssClasses\":\"fm-product\"},\"children\":[\"3jphvi\",\"jr5yi9\",\"i8vojw\"]},{\"id\":\"3jphvi\",\"name\":\"div\",\"parent\":\"rlhksy\",\"settings\":{\"tag\":\"a\",\"_cssClasses\":\"fm-productimage\",\"link\":{\"type\":\"external\",\"url\":\"#demo\"}},\"children\":[\"hthy52\",\"eqgds8\",\"lxphmu\"]},{\"id\":\"hthy52\",\"name\":\"image\",\"parent\":\"3jphvi\",\"settings\":{\"image\":{\"url\":\"https:\\/\\/images.unsplash.com\\/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=700&q=85\",\"external\":true,\"filename\":\"photo-1598300042247-d088f8ab3a91\"},\"altText\":\"A sculptural chair for a contemporary home\"},\"children\":[]},{\"id\":\"eqgds8\",\"name\":\"text-basic\",\"parent\":\"3jphvi\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"_cssClasses\":\"fm-badge\",\"text\":\"GOOD DESIGN\"},\"children\":[]},{\"id\":\"lxphmu\",\"name\":\"text-basic\",\"parent\":\"3jphvi\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"_cssClasses\":\"fm-plus\",\"text\":\"\\u2197\"},\"children\":[]},{\"id\":\"jr5yi9\",\"name\":\"div\",\"parent\":\"rlhksy\",\"settings\":{\"_cssClasses\":\"fm-row fm-producttitle\"},\"children\":[\"rhnu98\",\"ng813u\"]},{\"id\":\"rhnu98\",\"name\":\"heading\",\"parent\":\"jr5yi9\",\"settings\":{\"tag\":\"h3\",\"text\":\"The everyday chair\"},\"children\":[]},{\"id\":\"ng813u\",\"name\":\"text-basic\",\"parent\":\"jr5yi9\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"\\u00a3145\"},\"children\":[]},{\"id\":\"i8vojw\",\"name\":\"text-basic\",\"parent\":\"rlhksy\",\"settings\":{\"tag\":\"p\",\"_cssClasses\":\"fm-muted\",\"text\":\"Furniture\"},\"children\":[]},{\"id\":\"e1g7s8\",\"name\":\"div\",\"parent\":\"dp5bsz\",\"settings\":{\"_cssClasses\":\"fm-product\"},\"children\":[\"yqos6w\",\"wl66hi\",\"7wt7de\"]},{\"id\":\"yqos6w\",\"name\":\"div\",\"parent\":\"e1g7s8\",\"settings\":{\"tag\":\"a\",\"_cssClasses\":\"fm-productimage\",\"link\":{\"type\":\"external\",\"url\":\"#demo\"}},\"children\":[\"974w4j\",\"ef1yw4\",\"rj05zs\"]},{\"id\":\"974w4j\",\"name\":\"image\",\"parent\":\"yqos6w\",\"settings\":{\"image\":{\"url\":\"https:\\/\\/images.unsplash.com\\/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=700&q=85\",\"external\":true,\"filename\":\"photo-1584100936595-c0654b55a2e2\"},\"altText\":\"A cosy living room with soft cushions\"},\"children\":[]},{\"id\":\"ef1yw4\",\"name\":\"text-basic\",\"parent\":\"yqos6w\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"_cssClasses\":\"fm-badge\",\"text\":\"THE EDIT\"},\"children\":[]},{\"id\":\"rj05zs\",\"name\":\"text-basic\",\"parent\":\"yqos6w\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"_cssClasses\":\"fm-plus\",\"text\":\"\\u2197\"},\"children\":[]},{\"id\":\"wl66hi\",\"name\":\"div\",\"parent\":\"e1g7s8\",\"settings\":{\"_cssClasses\":\"fm-row fm-producttitle\"},\"children\":[\"z9ge2y\",\"a7fpwb\"]},{\"id\":\"z9ge2y\",\"name\":\"heading\",\"parent\":\"wl66hi\",\"settings\":{\"tag\":\"h3\",\"text\":\"A softer landing\"},\"children\":[]},{\"id\":\"a7fpwb\",\"name\":\"text-basic\",\"parent\":\"wl66hi\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"\\u00a338\"},\"children\":[]},{\"id\":\"7wt7de\",\"name\":\"text-basic\",\"parent\":\"e1g7s8\",\"settings\":{\"tag\":\"p\",\"_cssClasses\":\"fm-muted\",\"text\":\"Soft furnishings\"},\"children\":[]},{\"id\":\"l7gbt0\",\"name\":\"div\",\"parent\":\"dp5bsz\",\"settings\":{\"_cssClasses\":\"fm-product\"},\"children\":[\"ur1hor\",\"twkt6g\",\"m4qpj5\"]},{\"id\":\"ur1hor\",\"name\":\"div\",\"parent\":\"l7gbt0\",\"settings\":{\"tag\":\"a\",\"_cssClasses\":\"fm-productimage\",\"link\":{\"type\":\"external\",\"url\":\"#demo\"}},\"children\":[\"j6l3qt\",\"2fze2c\",\"2tlr9h\"]},{\"id\":\"j6l3qt\",\"name\":\"image\",\"parent\":\"ur1hor\",\"settings\":{\"image\":{\"url\":\"https:\\/\\/images.unsplash.com\\/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=85\",\"external\":true,\"filename\":\"photo-1507473885765-e6ed057f782c\"},\"altText\":\"A modern lamp with a sculptural shade\"},\"children\":[]},{\"id\":\"2fze2c\",\"name\":\"text-basic\",\"parent\":\"ur1hor\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"_cssClasses\":\"fm-badge\",\"text\":\"NEW COLOUR\"},\"children\":[]},{\"id\":\"2tlr9h\",\"name\":\"text-basic\",\"parent\":\"ur1hor\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"_cssClasses\":\"fm-plus\",\"text\":\"\\u2197\"},\"children\":[]},{\"id\":\"twkt6g\",\"name\":\"div\",\"parent\":\"l7gbt0\",\"settings\":{\"_cssClasses\":\"fm-row fm-producttitle\"},\"children\":[\"q3rqom\",\"nj1tuq\"]},{\"id\":\"q3rqom\",\"name\":\"heading\",\"parent\":\"twkt6g\",\"settings\":{\"tag\":\"h3\",\"text\":\"Light, just right\"},\"children\":[]},{\"id\":\"nj1tuq\",\"name\":\"text-basic\",\"parent\":\"twkt6g\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"\\u00a389\"},\"children\":[]},{\"id\":\"m4qpj5\",\"name\":\"text-basic\",\"parent\":\"l7gbt0\",\"settings\":{\"tag\":\"p\",\"_cssClasses\":\"fm-muted\",\"text\":\"Lighting\"},\"children\":[]},{\"id\":\"maeq8m\",\"name\":\"div\",\"parent\":\"dp5bsz\",\"settings\":{\"_cssClasses\":\"fm-product\"},\"children\":[\"a6ujs3\",\"t25170\",\"79vxpc\"]},{\"id\":\"a6ujs3\",\"name\":\"div\",\"parent\":\"maeq8m\",\"settings\":{\"tag\":\"a\",\"_cssClasses\":\"fm-productimage\",\"link\":{\"type\":\"external\",\"url\":\"#demo\"}},\"children\":[\"sa4ygt\",\"gj1ibs\",\"myuhua\"]},{\"id\":\"sa4ygt\",\"name\":\"image\",\"parent\":\"a6ujs3\",\"settings\":{\"image\":{\"url\":\"https:\\/\\/images.unsplash.com\\/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=85\",\"external\":true,\"filename\":\"photo-1514228742587-6b1558fcca3d\"},\"altText\":\"A ceramic cup for everyday coffee\"},\"children\":[]},{\"id\":\"gj1ibs\",\"name\":\"text-basic\",\"parent\":\"a6ujs3\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"_cssClasses\":\"fm-badge\",\"text\":\"THE EDIT\"},\"children\":[]},{\"id\":\"myuhua\",\"name\":\"text-basic\",\"parent\":\"a6ujs3\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"_cssClasses\":\"fm-plus\",\"text\":\"\\u2197\"},\"children\":[]},{\"id\":\"t25170\",\"name\":\"div\",\"parent\":\"maeq8m\",\"settings\":{\"_cssClasses\":\"fm-row fm-producttitle\"},\"children\":[\"pyhzjh\",\"krf7ua\"]},{\"id\":\"pyhzjh\",\"name\":\"heading\",\"parent\":\"t25170\",\"settings\":{\"tag\":\"h3\",\"text\":\"Your morning ritual\"},\"children\":[]},{\"id\":\"krf7ua\",\"name\":\"text-basic\",\"parent\":\"t25170\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"\\u00a324\"},\"children\":[]},{\"id\":\"79vxpc\",\"name\":\"text-basic\",\"parent\":\"maeq8m\",\"settings\":{\"tag\":\"p\",\"_cssClasses\":\"fm-muted\",\"text\":\"Everyday objects\"},\"children\":[]},{\"id\":\"xseae1\",\"name\":\"text-basic\",\"parent\":\"30l9r0\",\"settings\":{\"tag\":\"p\",\"_cssClasses\":\"fm-micro\",\"text\":\"Illustrative collection and prices. Explore any item to learn about this portfolio demo.\"},\"children\":[]},{\"id\":\"o62std\",\"name\":\"section\",\"parent\":0,\"settings\":{\"_cssId\":\"story\",\"_cssClasses\":\"fm-story\",\"_attributes\":[{\"id\":\"p97xkv\",\"name\":\"data-bricks-import-scope-9pcuxl\",\"value\":\"\"}]},\"children\":[\"mz1vho\"]},{\"id\":\"mz1vho\",\"name\":\"container\",\"parent\":\"o62std\",\"settings\":{\"_cssClasses\":\"fm-wrap\"},\"children\":[\"m6w8b5\"]},{\"id\":\"m6w8b5\",\"name\":\"div\",\"parent\":\"mz1vho\",\"settings\":{\"_cssClasses\":\"fm-storygrid\"},\"children\":[\"9vovev\",\"yw30bj\"]},{\"id\":\"9vovev\",\"name\":\"div\",\"parent\":\"m6w8b5\",\"settings\":{\"_cssClasses\":\"fm-storyimage\"},\"children\":[\"tjig2l\"]},{\"id\":\"tjig2l\",\"name\":\"image\",\"parent\":\"9vovev\",\"settings\":{\"image\":{\"url\":\"https:\\/\\/images.unsplash.com\\/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85\",\"external\":true,\"filename\":\"photo-1600210492486-724fe5c67fb0\"},\"altText\":\"A thoughtfully furnished interior with natural wood and warm neutral textures\"},\"children\":[]},{\"id\":\"yw30bj\",\"name\":\"div\",\"parent\":\"m6w8b5\",\"settings\":{\"_cssClasses\":\"fm-storycopy\"},\"children\":[\"c9cnt7\",\"ziyqaz\",\"qcq4nw\",\"a5tcix\",\"relrs3\"]},{\"id\":\"c9cnt7\",\"name\":\"text-basic\",\"parent\":\"yw30bj\",\"settings\":{\"tag\":\"p\",\"_cssClasses\":\"fm-eyebrow\",\"text\":\"A DIFFERENT KIND OF EVERYDAY\"},\"children\":[]},{\"id\":\"ziyqaz\",\"name\":\"heading\",\"parent\":\"yw30bj\",\"settings\":{\"tag\":\"h2\",\"text\":\"A home should feel like you. Not a showroom.\"},\"children\":[]},{\"id\":\"qcq4nw\",\"name\":\"text-basic\",\"parent\":\"yw30bj\",\"settings\":{\"tag\":\"p\",\"text\":\"We\\u2019re here for the well-loved chair. The mug you always reach for. The unexpected colour that makes you smile.\"},\"children\":[]},{\"id\":\"a5tcix\",\"name\":\"text-basic\",\"parent\":\"yw30bj\",\"settings\":{\"tag\":\"p\",\"text\":\"Forma is a celebration of useful, beautiful things\\u2014and the people who make a place their own.\"},\"children\":[]},{\"id\":\"relrs3\",\"name\":\"text-link\",\"parent\":\"yw30bj\",\"settings\":{\"_cssClasses\":\"fm-textlink\",\"text\":\"Find your next favourite \\u2197\",\"link\":{\"type\":\"external\",\"url\":\"#shop\"}},\"children\":[]},{\"id\":\"9196rh\",\"name\":\"section\",\"parent\":0,\"settings\":{\"_cssClasses\":\"fm-details\",\"_attributes\":[{\"id\":\"vgpsqx\",\"name\":\"data-bricks-import-scope-9pcuxl\",\"value\":\"\"}]},\"children\":[\"t5n7ws\"]},{\"id\":\"t5n7ws\",\"name\":\"container\",\"parent\":\"9196rh\",\"settings\":{\"_cssClasses\":\"fm-wrap\"},\"children\":[\"1chkby\"]},{\"id\":\"1chkby\",\"name\":\"div\",\"parent\":\"t5n7ws\",\"settings\":{\"_cssClasses\":\"fm-detailgrid\"},\"children\":[\"g1vi4i\",\"vrti5o\",\"j2qp90\"]},{\"id\":\"g1vi4i\",\"name\":\"div\",\"parent\":\"1chkby\",\"settings\":[],\"children\":[\"hexk0z\",\"7tu6db\",\"11pc21\"]},{\"id\":\"hexk0z\",\"name\":\"text-basic\",\"parent\":\"g1vi4i\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"01 \\/ CHOOSE WELL\"},\"children\":[]},{\"id\":\"7tu6db\",\"name\":\"heading\",\"parent\":\"g1vi4i\",\"settings\":{\"tag\":\"h3\",\"text\":\"Fewer things. Better stories.\"},\"children\":[]},{\"id\":\"11pc21\",\"name\":\"text-basic\",\"parent\":\"g1vi4i\",\"settings\":{\"tag\":\"p\",\"text\":\"An intentionally small edit, with room for the pieces you\\u2019ll keep coming back to.\"},\"children\":[]},{\"id\":\"vrti5o\",\"name\":\"div\",\"parent\":\"1chkby\",\"settings\":[],\"children\":[\"eew177\",\"mzgjai\",\"6dp4xb\"]},{\"id\":\"eew177\",\"name\":\"text-basic\",\"parent\":\"vrti5o\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"02 \\/ LIVE A LITTLE\"},\"children\":[]},{\"id\":\"mzgjai\",\"name\":\"heading\",\"parent\":\"vrti5o\",\"settings\":{\"tag\":\"h3\",\"text\":\"A playful point of view.\"},\"children\":[]},{\"id\":\"6dp4xb\",\"name\":\"text-basic\",\"parent\":\"vrti5o\",\"settings\":{\"tag\":\"p\",\"text\":\"A fresh shape, a warm texture, an unexpected pairing. Good design makes everyday life more interesting.\"},\"children\":[]},{\"id\":\"j2qp90\",\"name\":\"div\",\"parent\":\"1chkby\",\"settings\":[],\"children\":[\"kidu22\",\"5kmorw\",\"5puqp9\"]},{\"id\":\"kidu22\",\"name\":\"text-basic\",\"parent\":\"j2qp90\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"03 \\/ MAKE IT YOURS\"},\"children\":[]},{\"id\":\"5kmorw\",\"name\":\"heading\",\"parent\":\"j2qp90\",\"settings\":{\"tag\":\"h3\",\"text\":\"Your space. Your own way.\"},\"children\":[]},{\"id\":\"5puqp9\",\"name\":\"text-basic\",\"parent\":\"j2qp90\",\"settings\":{\"tag\":\"p\",\"text\":\"Mix the old with the new. Let your personality lead. There\\u2019s no one right way to feel at home.\"},\"children\":[]},{\"id\":\"m94s2n\",\"name\":\"section\",\"parent\":0,\"settings\":{\"_cssId\":\"demo\",\"_cssClasses\":\"fm-demo\",\"_attributes\":[{\"id\":\"ekmkqw\",\"name\":\"data-bricks-import-scope-9pcuxl\",\"value\":\"\"}]},\"children\":[\"4zbxi8\"]},{\"id\":\"4zbxi8\",\"name\":\"container\",\"parent\":\"m94s2n\",\"settings\":{\"_cssClasses\":\"fm-wrap\"},\"children\":[\"zje68e\"]},{\"id\":\"zje68e\",\"name\":\"div\",\"parent\":\"4zbxi8\",\"settings\":{\"_cssClasses\":\"fm-row\"},\"children\":[\"a1abwr\",\"scwbg3\"]},{\"id\":\"a1abwr\",\"name\":\"heading\",\"parent\":\"zje68e\",\"settings\":{\"tag\":\"h2\",\"text\":\"Good design. Real possibilities.\"},\"children\":[]},{\"id\":\"scwbg3\",\"name\":\"div\",\"parent\":\"zje68e\",\"settings\":[],\"children\":[\"yz2ahw\",\"ligftc\"]},{\"id\":\"yz2ahw\",\"name\":\"text-basic\",\"parent\":\"scwbg3\",\"settings\":{\"tag\":\"p\",\"text\":\"This is a fictional ecommerce storefront built with WordPress and Bricks for a design portfolio. Products and prices are illustrative. Orders, payments, and checkout are not enabled.\"},\"children\":[]},{\"id\":\"ligftc\",\"name\":\"button\",\"parent\":\"scwbg3\",\"settings\":{\"_cssClasses\":\"fm-button\",\"text\":\"Back to the collection \\u2191\",\"link\":{\"type\":\"external\",\"url\":\"#shop\"}},\"children\":[]},{\"id\":\"8joycx\",\"name\":\"section\",\"parent\":0,\"settings\":{\"_cssClasses\":\"fm-footer\",\"_attributes\":[{\"id\":\"r2p4st\",\"name\":\"data-bricks-import-scope-9pcuxl\",\"value\":\"\"}]},\"children\":[\"x00dqg\"]},{\"id\":\"x00dqg\",\"name\":\"container\",\"parent\":\"8joycx\",\"settings\":{\"_cssClasses\":\"fm-wrap\"},\"children\":[\"wjfd85\",\"x4wvqc\"]},{\"id\":\"wjfd85\",\"name\":\"div\",\"parent\":\"x00dqg\",\"settings\":{\"_cssClasses\":\"fm-row\"},\"children\":[\"ho4gd5\",\"v7p0t2\",\"6203zf\"]},{\"id\":\"ho4gd5\",\"name\":\"div\",\"parent\":\"wjfd85\",\"settings\":{\"tag\":\"a\",\"_cssClasses\":\"fm-logo\",\"link\":{\"type\":\"external\",\"url\":\"#\"}},\"children\":[\"bgj9i0\",\"xa6900\"]},{\"id\":\"bgj9i0\",\"name\":\"text-basic\",\"parent\":\"ho4gd5\",\"settings\":{\"tag\":\"div\",\"text\":\"forma\"},\"children\":[]},{\"id\":\"xa6900\",\"name\":\"text-basic\",\"parent\":\"ho4gd5\",\"settings\":{\"tag\":\"custom\",\"customTag\":\"span\",\"text\":\"\\u00ae\"},\"children\":[]},{\"id\":\"v7p0t2\",\"name\":\"text-basic\",\"parent\":\"wjfd85\",\"settings\":{\"tag\":\"p\",\"text\":\"Objects for everyday living.\"},\"children\":[]},{\"id\":\"6203zf\",\"name\":\"text-link\",\"parent\":\"wjfd85\",\"settings\":{\"text\":\"Back to top \\u2191\",\"link\":{\"type\":\"external\",\"url\":\"#\"}},\"children\":[]},{\"id\":\"x4wvqc\",\"name\":\"div\",\"parent\":\"x00dqg\",\"settings\":{\"_cssClasses\":\"fm-footerbottom\"},\"children\":[\"ho60fx\",\"vfn6w2\"]},{\"id\":\"ho60fx\",\"name\":\"text-basic\",\"parent\":\"x4wvqc\",\"settings\":{\"tag\":\"p\",\"text\":\"Forma \\u00b7 An independent design concept\"},\"children\":[]},{\"id\":\"vfn6w2\",\"name\":\"text-basic\",\"parent\":\"x4wvqc\",\"settings\":{\"tag\":\"p\",\"text\":\"Built with WordPress + Bricks\"},\"children\":[]}],\"postId\":235,\"documentDigest\":\"4cfd04748bd58a2f287b7b7dfd5d1402f4aa8de04296045664fd422e0ff09687\"}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "success": true,
+      "data": {
+        "elements": [
+          {
+            "id": "9pcuxl",
+            "name": "section",
+            "parent": 0,
+            "settings": {
+              "_cssClasses": "fm-announcement",
+              "_attributes": [
+                {
+                  "id": "7gmrk5",
+                  "name": "data-bricks-import-scope-9pcuxl",
+                  "value": ""
+                }
+              ],
+              "_cssCustom": "body.page-id-235 .fm-wrap{width:100%;max-width:1320px;padding:0 40px;margin:0 auto}body.page-id-235 .fm-row{display:flex;align-items:center;justify-content:space-between;gap:28px;width:100%}body.page-id-235 .fm-announcement{background:#292d23;color:#fff;padding:12px 0;text-align:center}body.page-id-235 .fm-announcement p{font:10px/1.5 Arial,sans-serif;letter-spacing:1.6px;margin:0}body.page-id-235 .fm-nav{padding:23px 0;background:#fffdf8;border-bottom:1px solid #dfdfd5}body.page-id-235 .fm-logo{font:bold 49px/.9 Arial,sans-serif;letter-spacing:-4px;color:#292d23;text-decoration:none}body.page-id-235 .fm-logo span{font:12px Arial,sans-serif;vertical-align:top;letter-spacing:0;padding-left:5px}body.page-id-235 .fm-links{display:flex;gap:35px;align-items:center;font:13px Arial,sans-serif}body.page-id-235 .fm-links a{color:#292d23;text-decoration:none}body.page-id-235 .fm-bag{border-bottom:1px solid #292d23;padding-bottom:5px}body.page-id-235 .fm-hero{padding:38px 0 52px;background:#fffdf8}body.page-id-235 .fm-herogrid{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:35px;align-items:stretch}body.page-id-235 .fm-herocopy{padding:55px 35px 30px 0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}body.page-id-235 .fm-eyebrow{font:10px/1.6 Arial,sans-serif;letter-spacing:2px;margin:0 0 28px;color:#626855}body.page-id-235 .fm-hero h1{font:bold 76px/1.02 Arial,sans-serif;letter-spacing:-4.5px;color:#292d23;margin:0 0 25px}body.page-id-235 .fm-intro{font:17px/1.7 Arial,sans-serif;max-width:390px;color:#686b60;margin:0 0 28px}body.page-id-235 .fm-button{display:inline-flex;justify-content:center;align-items:center;background:#292d23;color:#fffdf8;font:bold 13px Arial,sans-serif;text-decoration:none;padding:18px 24px;border-radius:0}body.page-id-235 .fm-micro{font:11px/1.7 Arial,sans-serif;color:#6d7165;margin:20px 0 0}body.page-id-235 .fm-heroimage{position:relative;min-height:570px;background:#ded8c7}body.page-id-235 .fm-heroimage img{width:100%;height:100%;object-fit:cover;display:block}body.page-id-235 .fm-sticker{position:absolute;right:22px;top:22px;background:#e8ed95;border-radius:50%;width:112px;height:112px;display:flex;align-items:center;justify-content:center;text-align:center;font:bold 11px/1.5 Arial,sans-serif;transform:rotate(10deg);color:#292d23}body.page-id-235 .fm-imagecaption{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;background:#ece7db;padding:17px 20px;font:9px Arial,sans-serif;letter-spacing:1.3px;color:#292d23}body.page-id-235 .fm-strip{padding:25px 0;background:#e8ed95;color:#292d23}body.page-id-235 .fm-values{display:flex;width:100%;align-items:center;justify-content:space-around;gap:20px}body.page-id-235 .fm-values p{font:15px Arial,sans-serif;margin:0}body.page-id-235 .fm-values span{font-size:25px}body.page-id-235 .fm-shop{padding:85px 0;background:#fffdf8;color:#292d23}body.page-id-235 .fm-sectionhead{align-items:flex-end;margin-bottom:38px}body.page-id-235 .fm-shop h2,body.page-id-235 .fm-story h2,body.page-id-235 .fm-demo h2{font:bold 49px/1.08 Arial,sans-serif;letter-spacing:-2.5px;margin:0;color:inherit}body.page-id-235 .fm-description{font:14px/1.7 Arial,sans-serif;color:#686b60}body.page-id-235 .fm-products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;width:100%}body.page-id-235 .fm-productimage{display:block;width:100%;height:330px;background:#eeede5;position:relative;overflow:hidden}body.page-id-235 .fm-productimage img{width:100%;height:100%;object-fit:cover;transition:transform .3s}body.page-id-235 .fm-productimage:hover img{transform:scale(1.04)}body.page-id-235 .fm-badge{position:absolute;top:14px;left:14px;background:#fffdf8;padding:6px 9px;font:8px Arial,sans-serif;letter-spacing:1px;color:#292d23}body.page-id-235 .fm-plus{position:absolute;bottom:12px;right:12px;width:32px;height:32px;background:#fffdf8;display:flex;align-items:center;justify-content:center;color:#292d23}body.page-id-235 .fm-producttitle{align-items:flex-start;gap:10px;margin-top:18px}body.page-id-235 .fm-product h3{font:bold 14px/1.4 Arial,sans-serif;margin:0;color:#292d23}body.page-id-235 .fm-producttitle>span{font:13px/1.4 Arial,sans-serif;white-space:nowrap}body.page-id-235 .fm-muted{font:11px/1.6 Arial,sans-serif;color:#7b7e71;margin-top:5px}body.page-id-235 .fm-story{padding:70px 0;background:#e7ad91;color:#292d23}body.page-id-235 .fm-storygrid{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:80px;align-items:center}body.page-id-235 .fm-storyimage{height:540px}body.page-id-235 .fm-storyimage img{height:100%;width:100%;object-fit:cover}body.page-id-235 .fm-storycopy p:not(body.page-id-235 .fm-eyebrow){font:15px/1.8 Arial,sans-serif;max-width:430px;margin-top:25px}body.page-id-235 .fm-textlink{display:inline-block;color:#292d23;font:bold 12px Arial,sans-serif;text-decoration:none;border-bottom:1px solid #292d23;padding-bottom:9px;margin-top:28px}body.page-id-235 .fm-details{background:#fffdf8;padding:80px 0;color:#292d23}body.page-id-235 .fm-detailgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:65px;width:100%}body.page-id-235 .fm-detailgrid span{font:9px Arial,sans-serif;letter-spacing:1.5px;color:#767b69}body.page-id-235 .fm-detailgrid h3{font:bold 28px/1.15 Arial,sans-serif;letter-spacing:-1px;margin:23px 0 18px;color:#292d23}body.page-id-235 .fm-detailgrid p{font:13px/1.8 Arial,sans-serif;color:#686b60}body.page-id-235 .fm-demo{padding:65px 0;background:#e8ed95;color:#292d23}body.page-id-235 .fm-demo body.page-id-235 .fm-row>div{max-width:440px}body.page-id-235 .fm-demo p{font:14px/1.8 Arial,sans-serif;margin:0 0 25px}body.page-id-235 .fm-footer{padding:45px 0 20px;background:#292d23;color:#fffdf8}body.page-id-235 .fm-footer body.page-id-235 .fm-logo{color:#fffdf8}body.page-id-235 .fm-footer p,body.page-id-235 .fm-footer a:not(body.page-id-235 .fm-logo){font:12px/1.6 Arial,sans-serif;color:#c4c8b7;text-decoration:none}body.page-id-235 .fm-footerbottom{display:flex;justify-content:space-between;width:100%;border-top:1px solid #55594a;padding-top:22px;margin-top:35px}body.page-id-235 .fm-footerbottom p{font-size:10px}@media(max-width:991px){body.page-id-235 .fm-products{grid-template-columns:repeat(2,minmax(0,1fr))}body.page-id-235 .fm-hero h1{font-size:60px}body.page-id-235 .fm-herocopy{padding:30px 0}body.page-id-235 .fm-storygrid{gap:35px}body.page-id-235 .fm-detailgrid{gap:30px}}@media(max-width:767px){body.page-id-235 .fm-wrap{padding:0 20px}body.page-id-235 .fm-nav{padding:20px 0}body.page-id-235 .fm-logo{font-size:40px}body.page-id-235 .fm-links{gap:12px}body.page-id-235 .fm-links>a:not(:last-child){display:none}body.page-id-235 .fm-announcement p{font-size:8px;letter-spacing:.7px}body.page-id-235 .fm-herogrid,body.page-id-235 .fm-storygrid,body.page-id-235 .fm-detailgrid{grid-template-columns:1fr}body.page-id-235 .fm-hero{padding-top:15px}body.page-id-235 .fm-herocopy{padding:30px 0 5px}body.page-id-235 .fm-hero h1{font-size:53px;letter-spacing:-3px}body.page-id-235 .fm-intro{font-size:15px}body.page-id-235 .fm-heroimage{height:440px;min-height:0}body.page-id-235 .fm-sticker{width:90px;height:90px;font-size:9px}body.page-id-235 .fm-values{flex-wrap:wrap;gap:10px}body.page-id-235 .fm-values p{font-size:11px}body.page-id-235 .fm-values span{font-size:16px}body.page-id-235 .fm-values span:last-of-type{display:none}body.page-id-235 .fm-shop,body.page-id-235 .fm-details{padding:55px 0}body.page-id-235 .fm-sectionhead{flex-direction:column;align-items:flex-start;gap:22px}body.page-id-235 .fm-shop h2,body.page-id-235 .fm-story h2,body.page-id-235 .fm-demo h2{font-size:38px;letter-spacing:-1.8px}body.page-id-235 .fm-products{gap:25px 14px}body.page-id-235 .fm-productimage{height:230px}body.page-id-235 .fm-producttitle{flex-direction:column;gap:5px}body.page-id-235 .fm-product h3{font-size:13px}body.page-id-235 .fm-badge{font-size:7px;top:9px;left:9px;padding:5px 6px}body.page-id-235 .fm-story{padding:45px 0}body.page-id-235 .fm-storyimage{height:390px}body.page-id-235 .fm-storycopy p:not(body.page-id-235 .fm-eyebrow){font-size:14px}body.page-id-235 .fm-detailgrid{gap:40px}body.page-id-235 .fm-demo{padding:45px 0}body.page-id-235 .fm-demo>body.page-id-235 .fm-wrap>body.page-id-235 .fm-row{flex-direction:column;align-items:flex-start}body.page-id-235 .fm-footer>body.page-id-235 .fm-wrap>body.page-id-235 .fm-row,body.page-id-235 .fm-footerbottom{flex-direction:column;align-items:flex-start;gap:20px}body.page-id-235 .fm-footerbottom{gap:8px}}@media(max-width:360px){body.page-id-235 .fm-hero h1{font-size:45px}body.page-id-235 .fm-productimage{height:190px}body.page-id-235 .fm-heroimage{height:370px}}body.page-id-235{background:#fffdf8}body.page-id-235 #brx-header,body.page-id-235 #brx-footer{display:none!important}body.page-id-235 #brx-content{overflow:clip}body.page-id-235 #brx-content *{box-sizing:border-box}body.page-id-235 #brx-content .fm-wrap{width:100%;max-width:1320px;gap:0}body.page-id-235 #brx-content .fm-row{flex-direction:row;width:100%}body.page-id-235 #brx-content .fm-links{width:auto;flex-direction:row}body.page-id-235 #brx-content .fm-products>*,body.page-id-235 #brx-content .fm-herogrid>*{min-width:0}body.page-id-235 #brx-content img{display:block;max-width:100%}body.page-id-235 #brx-content .fm-heroimage{height:570px}body.page-id-235 #brx-content .fm-button{margin-bottom:0}body.page-id-235 #brx-content .fm-productimage img{height:100%}body.page-id-235 #brx-content .fm-heroimage img{height:100%}body.page-id-235 #brx-content .fm-sectionhead{margin-bottom:38px}body.page-id-235 #brx-content .fm-producttitle{margin-top:18px}body.page-id-235 #brx-content .fm-storycopy p:not(.fm-eyebrow){margin-top:25px}@media(max-width:767px){body.page-id-235 #brx-content .fm-heroimage{height:440px}body.page-id-235 #brx-content .fm-sectionhead,body.page-id-235 #brx-content .fm-producttitle,body.page-id-235 #brx-content .fm-demo>.fm-wrap>.fm-row,body.page-id-235 #brx-content .fm-footer>.fm-wrap>.fm-row{flex-direction:column;align-items:flex-start}body.page-id-235 #brx-content .fm-hero h1{font-size:clamp(42px,13vw,53px)}body.page-id-235 #brx-content .fm-sticker{width:90px;height:90px}body.page-id-235 #brx-content .fm-footerbottom{flex-direction:column}}body.page-id-235 #brx-content .fm-footer .fm-logo{color:#fffdf8}body.page-id-235 #brx-content .fm-logo{display:inline-flex;align-items:flex-start}body.page-id-235 #brx-content .fm-logo span{display:inline-block}"
+            },
+            "children": [
+              "aifsd8"
+            ]
+          },
+          {
+            "id": "aifsd8",
+            "name": "container",
+            "parent": "9pcuxl",
+            "settings": {
+              "_cssClasses": "fm-wrap"
+            },
+            "children": [
+              "f1cspu"
+            ]
+          },
+          {
+            "id": "f1cspu",
+            "name": "text-basic",
+            "parent": "aifsd8",
+            "settings": {
+              "tag": "p",
+              "text": "GOOD THINGS FOR YOUR EVERYDAY.   A CONCEPT STORE BY DESIGN."
+            },
+            "children": []
+          },
+          {
+            "id": "0t83jo",
+            "name": "section",
+            "parent": 0,
+            "settings": {
+              "_cssClasses": "fm-nav",
+              "_attributes": [
+                {
+                  "id": "2b5yfz",
+                  "name": "data-bricks-import-scope-9pcuxl",
+                  "value": ""
+                }
+              ]
+            },
+            "children": [
+              "793nmr"
+            ]
+          },
+          {
+            "id": "793nmr",
+            "name": "container",
+            "parent": "0t83jo",
+            "settings": {
+              "_cssClasses": "fm-wrap"
+            },
+            "children": [
+              "zamjlr"
+            ]
+          },
+          {
+            "id": "zamjlr",
+            "name": "div",
+            "parent": "793nmr",
+            "settings": {
+              "_cssClasses": "fm-row"
+            },
+            "children": [
+              "exczu1",
+              "u9gtva"
+            ]
+          },
+          {
+            "id": "exczu1",
+            "name": "div",
+            "parent": "zamjlr",
+            "settings": {
+              "tag": "a",
+              "_cssClasses": "fm-logo",
+              "link": {
+                "type": "external",
+                "url": "#"
+              }
+            },
+            "children": [
+              "m8b67w",
+              "1jqd0a"
+            ]
+          },
+          {
+            "id": "m8b67w",
+            "name": "text-basic",
+            "parent": "exczu1",
+            "settings": {
+              "tag": "div",
+              "text": "forma"
+            },
+            "children": []
+          },
+          {
+            "id": "1jqd0a",
+            "name": "text-basic",
+            "parent": "exczu1",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "®"
+            },
+            "children": []
+          },
+          {
+            "id": "u9gtva",
+            "name": "div",
+            "parent": "zamjlr",
+            "settings": {
+              "_cssClasses": "fm-links"
+            },
+            "children": [
+              "56hddu",
+              "qtk8tk",
+              "1y75pc"
+            ]
+          },
+          {
+            "id": "56hddu",
+            "name": "text-link",
+            "parent": "u9gtva",
+            "settings": {
+              "text": "Shop the edit",
+              "link": {
+                "type": "external",
+                "url": "#shop"
+              }
+            },
+            "children": []
+          },
+          {
+            "id": "qtk8tk",
+            "name": "text-link",
+            "parent": "u9gtva",
+            "settings": {
+              "text": "Our approach",
+              "link": {
+                "type": "external",
+                "url": "#story"
+              }
+            },
+            "children": []
+          },
+          {
+            "id": "1y75pc",
+            "name": "text-link",
+            "parent": "u9gtva",
+            "settings": {
+              "_cssClasses": "fm-bag",
+              "text": "Store demo ↗",
+              "link": {
+                "type": "external",
+                "url": "#demo"
+              }
+            },
+            "children": []
+          },
+          {
+            "id": "un1nvt",
+            "name": "section",
+            "parent": 0,
+            "settings": {
+              "_cssClasses": "fm-hero",
+              "_attributes": [
+                {
+                  "id": "rmadav",
+                  "name": "data-bricks-import-scope-9pcuxl",
+                  "value": ""
+                }
+              ]
+            },
+            "children": [
+              "lbigiq"
+            ]
+          },
+          {
+            "id": "lbigiq",
+            "name": "container",
+            "parent": "un1nvt",
+            "settings": {
+              "_cssClasses": "fm-wrap"
+            },
+            "children": [
+              "9leuah"
+            ]
+          },
+          {
+            "id": "9leuah",
+            "name": "div",
+            "parent": "lbigiq",
+            "settings": {
+              "_cssClasses": "fm-herogrid"
+            },
+            "children": [
+              "jjsir8",
+              "nq9gk2"
+            ]
+          },
+          {
+            "id": "jjsir8",
+            "name": "div",
+            "parent": "9leuah",
+            "settings": {
+              "_cssClasses": "fm-herocopy"
+            },
+            "children": [
+              "jpi3hi",
+              "cais6v",
+              "73ug61",
+              "2eps0s",
+              "9hkvwq"
+            ]
+          },
+          {
+            "id": "jpi3hi",
+            "name": "text-basic",
+            "parent": "jjsir8",
+            "settings": {
+              "tag": "p",
+              "_cssClasses": "fm-eyebrow",
+              "text": "LESS ORDINARY. MORE YOU."
+            },
+            "children": []
+          },
+          {
+            "id": "cais6v",
+            "name": "heading",
+            "parent": "jjsir8",
+            "settings": {
+              "tag": "h1",
+              "text": "Make room for good things."
+            },
+            "children": []
+          },
+          {
+            "id": "73ug61",
+            "name": "text-basic",
+            "parent": "jjsir8",
+            "settings": {
+              "tag": "p",
+              "_cssClasses": "fm-intro",
+              "text": "Thoughtful objects. Playful details. A little more personality for the place you call home."
+            },
+            "children": []
+          },
+          {
+            "id": "2eps0s",
+            "name": "button",
+            "parent": "jjsir8",
+            "settings": {
+              "_cssClasses": "fm-button",
+              "text": "Discover the collection ↗",
+              "link": {
+                "type": "external",
+                "url": "#shop"
+              }
+            },
+            "children": []
+          },
+          {
+            "id": "9hkvwq",
+            "name": "text-basic",
+            "parent": "jjsir8",
+            "settings": {
+              "tag": "p",
+              "_cssClasses": "fm-micro",
+              "text": "Considered design for everyday living."
+            },
+            "children": []
+          },
+          {
+            "id": "nq9gk2",
+            "name": "div",
+            "parent": "9leuah",
+            "settings": {
+              "_cssClasses": "fm-heroimage"
+            },
+            "children": [
+              "qeasr8",
+              "evv6o0",
+              "x94e51"
+            ]
+          },
+          {
+            "id": "qeasr8",
+            "name": "image",
+            "parent": "nq9gk2",
+            "settings": {
+              "image": {
+                "url": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+                "external": true,
+                "filename": "photo-1616486338812-3dadae4b4ace"
+              },
+              "altText": "A bright contemporary living room with warm natural textures"
+            },
+            "children": []
+          },
+          {
+            "id": "evv6o0",
+            "name": "div",
+            "parent": "nq9gk2",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "_cssClasses": "fm-sticker"
+            },
+            "children": [
+              "hufgua",
+              "fm7sd6",
+              "sqzthb"
+            ]
+          },
+          {
+            "id": "hufgua",
+            "name": "text-basic",
+            "parent": "evv6o0",
+            "settings": {
+              "tag": "div",
+              "text": "A FRESH"
+            },
+            "children": []
+          },
+          {
+            "id": "fm7sd6",
+            "name": "text-basic",
+            "parent": "evv6o0",
+            "settings": {
+              "tag": "div",
+              "text": "PERSPECTIVE"
+            },
+            "children": []
+          },
+          {
+            "id": "sqzthb",
+            "name": "text-basic",
+            "parent": "evv6o0",
+            "settings": {
+              "tag": "div",
+              "text": "↗"
+            },
+            "children": []
+          },
+          {
+            "id": "x94e51",
+            "name": "div",
+            "parent": "nq9gk2",
+            "settings": {
+              "_cssClasses": "fm-imagecaption"
+            },
+            "children": [
+              "sz0eiu",
+              "2rip1p"
+            ]
+          },
+          {
+            "id": "sz0eiu",
+            "name": "text-basic",
+            "parent": "x94e51",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "THE EVERYDAY COLLECTION"
+            },
+            "children": []
+          },
+          {
+            "id": "2rip1p",
+            "name": "text-basic",
+            "parent": "x94e51",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "01 — 04"
+            },
+            "children": []
+          },
+          {
+            "id": "q8qsqn",
+            "name": "section",
+            "parent": 0,
+            "settings": {
+              "_cssClasses": "fm-strip",
+              "_attributes": [
+                {
+                  "id": "orw3f6",
+                  "name": "data-bricks-import-scope-9pcuxl",
+                  "value": ""
+                }
+              ]
+            },
+            "children": [
+              "la2mxm"
+            ]
+          },
+          {
+            "id": "la2mxm",
+            "name": "container",
+            "parent": "q8qsqn",
+            "settings": {
+              "_cssClasses": "fm-wrap"
+            },
+            "children": [
+              "plza7r"
+            ]
+          },
+          {
+            "id": "plza7r",
+            "name": "div",
+            "parent": "la2mxm",
+            "settings": {
+              "_cssClasses": "fm-values"
+            },
+            "children": [
+              "3dgax5",
+              "u00q6r",
+              "uu3pni",
+              "sy0pvj",
+              "wuz238"
+            ]
+          },
+          {
+            "id": "3dgax5",
+            "name": "text-basic",
+            "parent": "plza7r",
+            "settings": {
+              "tag": "p",
+              "text": "Considered materials"
+            },
+            "children": []
+          },
+          {
+            "id": "u00q6r",
+            "name": "text-basic",
+            "parent": "plza7r",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "✳"
+            },
+            "children": []
+          },
+          {
+            "id": "uu3pni",
+            "name": "text-basic",
+            "parent": "plza7r",
+            "settings": {
+              "tag": "p",
+              "text": "Made for real life"
+            },
+            "children": []
+          },
+          {
+            "id": "sy0pvj",
+            "name": "text-basic",
+            "parent": "plza7r",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "✳"
+            },
+            "children": []
+          },
+          {
+            "id": "wuz238",
+            "name": "text-basic",
+            "parent": "plza7r",
+            "settings": {
+              "tag": "p",
+              "text": "Personality included"
+            },
+            "children": []
+          },
+          {
+            "id": "35do7a",
+            "name": "section",
+            "parent": 0,
+            "settings": {
+              "_cssId": "shop",
+              "_cssClasses": "fm-shop",
+              "_attributes": [
+                {
+                  "id": "j0cn0o",
+                  "name": "data-bricks-import-scope-9pcuxl",
+                  "value": ""
+                }
+              ]
+            },
+            "children": [
+              "30l9r0"
+            ]
+          },
+          {
+            "id": "30l9r0",
+            "name": "container",
+            "parent": "35do7a",
+            "settings": {
+              "_cssClasses": "fm-wrap"
+            },
+            "children": [
+              "xmzvzf",
+              "dp5bsz",
+              "xseae1"
+            ]
+          },
+          {
+            "id": "xmzvzf",
+            "name": "div",
+            "parent": "30l9r0",
+            "settings": {
+              "_cssClasses": "fm-row fm-sectionhead"
+            },
+            "children": [
+              "gf8d4d",
+              "mij424"
+            ]
+          },
+          {
+            "id": "gf8d4d",
+            "name": "div",
+            "parent": "xmzvzf",
+            "settings": [],
+            "children": [
+              "u4q5cb",
+              "bkca1r"
+            ]
+          },
+          {
+            "id": "u4q5cb",
+            "name": "text-basic",
+            "parent": "gf8d4d",
+            "settings": {
+              "tag": "p",
+              "_cssClasses": "fm-eyebrow",
+              "text": "THE CURATED EDIT"
+            },
+            "children": []
+          },
+          {
+            "id": "bkca1r",
+            "name": "heading",
+            "parent": "gf8d4d",
+            "settings": {
+              "tag": "h2",
+              "text": "Small changes. Big good energy."
+            },
+            "children": []
+          },
+          {
+            "id": "mij424",
+            "name": "text-basic",
+            "parent": "xmzvzf",
+            "settings": {
+              "tag": "p",
+              "_cssClasses": "fm-description",
+              "text": "Fresh finds for your favourite corners.<br>Choose something that feels like you."
+            },
+            "children": []
+          },
+          {
+            "id": "dp5bsz",
+            "name": "div",
+            "parent": "30l9r0",
+            "settings": {
+              "_cssClasses": "fm-products"
+            },
+            "children": [
+              "rlhksy",
+              "e1g7s8",
+              "l7gbt0",
+              "maeq8m"
+            ]
+          },
+          {
+            "id": "rlhksy",
+            "name": "div",
+            "parent": "dp5bsz",
+            "settings": {
+              "_cssClasses": "fm-product"
+            },
+            "children": [
+              "3jphvi",
+              "jr5yi9",
+              "i8vojw"
+            ]
+          },
+          {
+            "id": "3jphvi",
+            "name": "div",
+            "parent": "rlhksy",
+            "settings": {
+              "tag": "a",
+              "_cssClasses": "fm-productimage",
+              "link": {
+                "type": "external",
+                "url": "#demo"
+              }
+            },
+            "children": [
+              "hthy52",
+              "eqgds8",
+              "lxphmu"
+            ]
+          },
+          {
+            "id": "hthy52",
+            "name": "image",
+            "parent": "3jphvi",
+            "settings": {
+              "image": {
+                "url": "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=700&q=85",
+                "external": true,
+                "filename": "photo-1598300042247-d088f8ab3a91"
+              },
+              "altText": "A sculptural chair for a contemporary home"
+            },
+            "children": []
+          },
+          {
+            "id": "eqgds8",
+            "name": "text-basic",
+            "parent": "3jphvi",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "_cssClasses": "fm-badge",
+              "text": "GOOD DESIGN"
+            },
+            "children": []
+          },
+          {
+            "id": "lxphmu",
+            "name": "text-basic",
+            "parent": "3jphvi",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "_cssClasses": "fm-plus",
+              "text": "↗"
+            },
+            "children": []
+          },
+          {
+            "id": "jr5yi9",
+            "name": "div",
+            "parent": "rlhksy",
+            "settings": {
+              "_cssClasses": "fm-row fm-producttitle"
+            },
+            "children": [
+              "rhnu98",
+              "ng813u"
+            ]
+          },
+          {
+            "id": "rhnu98",
+            "name": "heading",
+            "parent": "jr5yi9",
+            "settings": {
+              "tag": "h3",
+              "text": "The everyday chair"
+            },
+            "children": []
+          },
+          {
+            "id": "ng813u",
+            "name": "text-basic",
+            "parent": "jr5yi9",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "£145"
+            },
+            "children": []
+          },
+          {
+            "id": "i8vojw",
+            "name": "text-basic",
+            "parent": "rlhksy",
+            "settings": {
+              "tag": "p",
+              "_cssClasses": "fm-muted",
+              "text": "Furniture"
+            },
+            "children": []
+          },
+          {
+            "id": "e1g7s8",
+            "name": "div",
+            "parent": "dp5bsz",
+            "settings": {
+              "_cssClasses": "fm-product"
+            },
+            "children": [
+              "yqos6w",
+              "wl66hi",
+              "7wt7de"
+            ]
+          },
+          {
+            "id": "yqos6w",
+            "name": "div",
+            "parent": "e1g7s8",
+            "settings": {
+              "tag": "a",
+              "_cssClasses": "fm-productimage",
+              "link": {
+                "type": "external",
+                "url": "#demo"
+              }
+            },
+            "children": [
+              "974w4j",
+              "ef1yw4",
+              "rj05zs"
+            ]
+          },
+          {
+            "id": "974w4j",
+            "name": "image",
+            "parent": "yqos6w",
+            "settings": {
+              "image": {
+                "url": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=700&q=85",
+                "external": true,
+                "filename": "photo-1584100936595-c0654b55a2e2"
+              },
+              "altText": "A cosy living room with soft cushions"
+            },
+            "children": []
+          },
+          {
+            "id": "ef1yw4",
+            "name": "text-basic",
+            "parent": "yqos6w",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "_cssClasses": "fm-badge",
+              "text": "THE EDIT"
+            },
+            "children": []
+          },
+          {
+            "id": "rj05zs",
+            "name": "text-basic",
+            "parent": "yqos6w",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "_cssClasses": "fm-plus",
+              "text": "↗"
+            },
+            "children": []
+          },
+          {
+            "id": "wl66hi",
+            "name": "div",
+            "parent": "e1g7s8",
+            "settings": {
+              "_cssClasses": "fm-row fm-producttitle"
+            },
+            "children": [
+              "z9ge2y",
+              "a7fpwb"
+            ]
+          },
+          {
+            "id": "z9ge2y",
+            "name": "heading",
+            "parent": "wl66hi",
+            "settings": {
+              "tag": "h3",
+              "text": "A softer landing"
+            },
+            "children": []
+          },
+          {
+            "id": "a7fpwb",
+            "name": "text-basic",
+            "parent": "wl66hi",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "£38"
+            },
+            "children": []
+          },
+          {
+            "id": "7wt7de",
+            "name": "text-basic",
+            "parent": "e1g7s8",
+            "settings": {
+              "tag": "p",
+              "_cssClasses": "fm-muted",
+              "text": "Soft furnishings"
+            },
+            "children": []
+          },
+          {
+            "id": "l7gbt0",
+            "name": "div",
+            "parent": "dp5bsz",
+            "settings": {
+              "_cssClasses": "fm-product"
+            },
+            "children": [
+              "ur1hor",
+              "twkt6g",
+              "m4qpj5"
+            ]
+          },
+          {
+            "id": "ur1hor",
+            "name": "div",
+            "parent": "l7gbt0",
+            "settings": {
+              "tag": "a",
+              "_cssClasses": "fm-productimage",
+              "link": {
+                "type": "external",
+                "url": "#demo"
+              }
+            },
+            "children": [
+              "j6l3qt",
+              "2fze2c",
+              "2tlr9h"
+            ]
+          },
+          {
+            "id": "j6l3qt",
+            "name": "image",
+            "parent": "ur1hor",
+            "settings": {
+              "image": {
+                "url": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=85",
+                "external": true,
+                "filename": "photo-1507473885765-e6ed057f782c"
+              },
+              "altText": "A modern lamp with a sculptural shade"
+            },
+            "children": []
+          },
+          {
+            "id": "2fze2c",
+            "name": "text-basic",
+            "parent": "ur1hor",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "_cssClasses": "fm-badge",
+              "text": "NEW COLOUR"
+            },
+            "children": []
+          },
+          {
+            "id": "2tlr9h",
+            "name": "text-basic",
+            "parent": "ur1hor",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "_cssClasses": "fm-plus",
+              "text": "↗"
+            },
+            "children": []
+          },
+          {
+            "id": "twkt6g",
+            "name": "div",
+            "parent": "l7gbt0",
+            "settings": {
+              "_cssClasses": "fm-row fm-producttitle"
+            },
+            "children": [
+              "q3rqom",
+              "nj1tuq"
+            ]
+          },
+          {
+            "id": "q3rqom",
+            "name": "heading",
+            "parent": "twkt6g",
+            "settings": {
+              "tag": "h3",
+              "text": "Light, just right"
+            },
+            "children": []
+          },
+          {
+            "id": "nj1tuq",
+            "name": "text-basic",
+            "parent": "twkt6g",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "£89"
+            },
+            "children": []
+          },
+          {
+            "id": "m4qpj5",
+            "name": "text-basic",
+            "parent": "l7gbt0",
+            "settings": {
+              "tag": "p",
+              "_cssClasses": "fm-muted",
+              "text": "Lighting"
+            },
+            "children": []
+          },
+          {
+            "id": "maeq8m",
+            "name": "div",
+            "parent": "dp5bsz",
+            "settings": {
+              "_cssClasses": "fm-product"
+            },
+            "children": [
+              "a6ujs3",
+              "t25170",
+              "79vxpc"
+            ]
+          },
+          {
+            "id": "a6ujs3",
+            "name": "div",
+            "parent": "maeq8m",
+            "settings": {
+              "tag": "a",
+              "_cssClasses": "fm-productimage",
+              "link": {
+                "type": "external",
+                "url": "#demo"
+              }
+            },
+            "children": [
+              "sa4ygt",
+              "gj1ibs",
+              "myuhua"
+            ]
+          },
+          {
+            "id": "sa4ygt",
+            "name": "image",
+            "parent": "a6ujs3",
+            "settings": {
+              "image": {
+                "url": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=85",
+                "external": true,
+                "filename": "photo-1514228742587-6b1558fcca3d"
+              },
+              "altText": "A ceramic cup for everyday coffee"
+            },
+            "children": []
+          },
+          {
+            "id": "gj1ibs",
+            "name": "text-basic",
+            "parent": "a6ujs3",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "_cssClasses": "fm-badge",
+              "text": "THE EDIT"
+            },
+            "children": []
+          },
+          {
+            "id": "myuhua",
+            "name": "text-basic",
+            "parent": "a6ujs3",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "_cssClasses": "fm-plus",
+              "text": "↗"
+            },
+            "children": []
+          },
+          {
+            "id": "t25170",
+            "name": "div",
+            "parent": "maeq8m",
+            "settings": {
+              "_cssClasses": "fm-row fm-producttitle"
+            },
+            "children": [
+              "pyhzjh",
+              "krf7ua"
+            ]
+          },
+          {
+            "id": "pyhzjh",
+            "name": "heading",
+            "parent": "t25170",
+            "settings": {
+              "tag": "h3",
+              "text": "Your morning ritual"
+            },
+            "children": []
+          },
+          {
+            "id": "krf7ua",
+            "name": "text-basic",
+            "parent": "t25170",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "£24"
+            },
+            "children": []
+          },
+          {
+            "id": "79vxpc",
+            "name": "text-basic",
+            "parent": "maeq8m",
+            "settings": {
+              "tag": "p",
+              "_cssClasses": "fm-muted",
+              "text": "Everyday objects"
+            },
+            "children": []
+          },
+          {
+            "id": "xseae1",
+            "name": "text-basic",
+            "parent": "30l9r0",
+            "settings": {
+              "tag": "p",
+              "_cssClasses": "fm-micro",
+              "text": "Illustrative collection and prices. Explore any item to learn about this portfolio demo."
+            },
+            "children": []
+          },
+          {
+            "id": "o62std",
+            "name": "section",
+            "parent": 0,
+            "settings": {
+              "_cssId": "story",
+              "_cssClasses": "fm-story",
+              "_attributes": [
+                {
+                  "id": "p97xkv",
+                  "name": "data-bricks-import-scope-9pcuxl",
+                  "value": ""
+                }
+              ]
+            },
+            "children": [
+              "mz1vho"
+            ]
+          },
+          {
+            "id": "mz1vho",
+            "name": "container",
+            "parent": "o62std",
+            "settings": {
+              "_cssClasses": "fm-wrap"
+            },
+            "children": [
+              "m6w8b5"
+            ]
+          },
+          {
+            "id": "m6w8b5",
+            "name": "div",
+            "parent": "mz1vho",
+            "settings": {
+              "_cssClasses": "fm-storygrid"
+            },
+            "children": [
+              "9vovev",
+              "yw30bj"
+            ]
+          },
+          {
+            "id": "9vovev",
+            "name": "div",
+            "parent": "m6w8b5",
+            "settings": {
+              "_cssClasses": "fm-storyimage"
+            },
+            "children": [
+              "tjig2l"
+            ]
+          },
+          {
+            "id": "tjig2l",
+            "name": "image",
+            "parent": "9vovev",
+            "settings": {
+              "image": {
+                "url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85",
+                "external": true,
+                "filename": "photo-1600210492486-724fe5c67fb0"
+              },
+              "altText": "A thoughtfully furnished interior with natural wood and warm neutral textures"
+            },
+            "children": []
+          },
+          {
+            "id": "yw30bj",
+            "name": "div",
+            "parent": "m6w8b5",
+            "settings": {
+              "_cssClasses": "fm-storycopy"
+            },
+            "children": [
+              "c9cnt7",
+              "ziyqaz",
+              "qcq4nw",
+              "a5tcix",
+              "relrs3"
+            ]
+          },
+          {
+            "id": "c9cnt7",
+            "name": "text-basic",
+            "parent": "yw30bj",
+            "settings": {
+              "tag": "p",
+              "_cssClasses": "fm-eyebrow",
+              "text": "A DIFFERENT KIND OF EVERYDAY"
+            },
+            "children": []
+          },
+          {
+            "id": "ziyqaz",
+            "name": "heading",
+            "parent": "yw30bj",
+            "settings": {
+              "tag": "h2",
+              "text": "A home should feel like you. Not a showroom."
+            },
+            "children": []
+          },
+          {
+            "id": "qcq4nw",
+            "name": "text-basic",
+            "parent": "yw30bj",
+            "settings": {
+              "tag": "p",
+              "text": "We’re here for the well-loved chair. The mug you always reach for. The unexpected colour that makes you smile."
+            },
+            "children": []
+          },
+          {
+            "id": "a5tcix",
+            "name": "text-basic",
+            "parent": "yw30bj",
+            "settings": {
+              "tag": "p",
+              "text": "Forma is a celebration of useful, beautiful things—and the people who make a place their own."
+            },
+            "children": []
+          },
+          {
+            "id": "relrs3",
+            "name": "text-link",
+            "parent": "yw30bj",
+            "settings": {
+              "_cssClasses": "fm-textlink",
+              "text": "Find your next favourite ↗",
+              "link": {
+                "type": "external",
+                "url": "#shop"
+              }
+            },
+            "children": []
+          },
+          {
+            "id": "9196rh",
+            "name": "section",
+            "parent": 0,
+            "settings": {
+              "_cssClasses": "fm-details",
+              "_attributes": [
+                {
+                  "id": "vgpsqx",
+                  "name": "data-bricks-import-scope-9pcuxl",
+                  "value": ""
+                }
+              ]
+            },
+            "children": [
+              "t5n7ws"
+            ]
+          },
+          {
+            "id": "t5n7ws",
+            "name": "container",
+            "parent": "9196rh",
+            "settings": {
+              "_cssClasses": "fm-wrap"
+            },
+            "children": [
+              "1chkby"
+            ]
+          },
+          {
+            "id": "1chkby",
+            "name": "div",
+            "parent": "t5n7ws",
+            "settings": {
+              "_cssClasses": "fm-detailgrid"
+            },
+            "children": [
+              "g1vi4i",
+              "vrti5o",
+              "j2qp90"
+            ]
+          },
+          {
+            "id": "g1vi4i",
+            "name": "div",
+            "parent": "1chkby",
+            "settings": [],
+            "children": [
+              "hexk0z",
+              "7tu6db",
+              "11pc21"
+            ]
+          },
+          {
+            "id": "hexk0z",
+            "name": "text-basic",
+            "parent": "g1vi4i",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "01 / CHOOSE WELL"
+            },
+            "children": []
+          },
+          {
+            "id": "7tu6db",
+            "name": "heading",
+            "parent": "g1vi4i",
+            "settings": {
+              "tag": "h3",
+              "text": "Fewer things. Better stories."
+            },
+            "children": []
+          },
+          {
+            "id": "11pc21",
+            "name": "text-basic",
+            "parent": "g1vi4i",
+            "settings": {
+              "tag": "p",
+              "text": "An intentionally small edit, with room for the pieces you’ll keep coming back to."
+            },
+            "children": []
+          },
+          {
+            "id": "vrti5o",
+            "name": "div",
+            "parent": "1chkby",
+            "settings": [],
+            "children": [
+              "eew177",
+              "mzgjai",
+              "6dp4xb"
+            ]
+          },
+          {
+            "id": "eew177",
+            "name": "text-basic",
+            "parent": "vrti5o",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "02 / LIVE A LITTLE"
+            },
+            "children": []
+          },
+          {
+            "id": "mzgjai",
+            "name": "heading",
+            "parent": "vrti5o",
+            "settings": {
+              "tag": "h3",
+              "text": "A playful point of view."
+            },
+            "children": []
+          },
+          {
+            "id": "6dp4xb",
+            "name": "text-basic",
+            "parent": "vrti5o",
+            "settings": {
+              "tag": "p",
+              "text": "A fresh shape, a warm texture, an unexpected pairing. Good design makes everyday life more interesting."
+            },
+            "children": []
+          },
+          {
+            "id": "j2qp90",
+            "name": "div",
+            "parent": "1chkby",
+            "settings": [],
+            "children": [
+              "kidu22",
+              "5kmorw",
+              "5puqp9"
+            ]
+          },
+          {
+            "id": "kidu22",
+            "name": "text-basic",
+            "parent": "j2qp90",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "03 / MAKE IT YOURS"
+            },
+            "children": []
+          },
+          {
+            "id": "5kmorw",
+            "name": "heading",
+            "parent": "j2qp90",
+            "settings": {
+              "tag": "h3",
+              "text": "Your space. Your own way."
+            },
+            "children": []
+          },
+          {
+            "id": "5puqp9",
+            "name": "text-basic",
+            "parent": "j2qp90",
+            "settings": {
+              "tag": "p",
+              "text": "Mix the old with the new. Let your personality lead. There’s no one right way to feel at home."
+            },
+            "children": []
+          },
+          {
+            "id": "m94s2n",
+            "name": "section",
+            "parent": 0,
+            "settings": {
+              "_cssId": "demo",
+              "_cssClasses": "fm-demo",
+              "_attributes": [
+                {
+                  "id": "ekmkqw",
+                  "name": "data-bricks-import-scope-9pcuxl",
+                  "value": ""
+                }
+              ]
+            },
+            "children": [
+              "4zbxi8"
+            ]
+          },
+          {
+            "id": "4zbxi8",
+            "name": "container",
+            "parent": "m94s2n",
+            "settings": {
+              "_cssClasses": "fm-wrap"
+            },
+            "children": [
+              "zje68e"
+            ]
+          },
+          {
+            "id": "zje68e",
+            "name": "div",
+            "parent": "4zbxi8",
+            "settings": {
+              "_cssClasses": "fm-row"
+            },
+            "children": [
+              "a1abwr",
+              "scwbg3"
+            ]
+          },
+          {
+            "id": "a1abwr",
+            "name": "heading",
+            "parent": "zje68e",
+            "settings": {
+              "tag": "h2",
+              "text": "Good design. Real possibilities."
+            },
+            "children": []
+          },
+          {
+            "id": "scwbg3",
+            "name": "div",
+            "parent": "zje68e",
+            "settings": [],
+            "children": [
+              "yz2ahw",
+              "ligftc"
+            ]
+          },
+          {
+            "id": "yz2ahw",
+            "name": "text-basic",
+            "parent": "scwbg3",
+            "settings": {
+              "tag": "p",
+              "text": "This is a fictional ecommerce storefront built with WordPress and Bricks for a design portfolio. Products and prices are illustrative. Orders, payments, and checkout are not enabled."
+            },
+            "children": []
+          },
+          {
+            "id": "ligftc",
+            "name": "button",
+            "parent": "scwbg3",
+            "settings": {
+              "_cssClasses": "fm-button",
+              "text": "Back to the collection ↑",
+              "link": {
+                "type": "external",
+                "url": "#shop"
+              }
+            },
+            "children": []
+          },
+          {
+            "id": "8joycx",
+            "name": "section",
+            "parent": 0,
+            "settings": {
+              "_cssClasses": "fm-footer",
+              "_attributes": [
+                {
+                  "id": "r2p4st",
+                  "name": "data-bricks-import-scope-9pcuxl",
+                  "value": ""
+                }
+              ]
+            },
+            "children": [
+              "x00dqg"
+            ]
+          },
+          {
+            "id": "x00dqg",
+            "name": "container",
+            "parent": "8joycx",
+            "settings": {
+              "_cssClasses": "fm-wrap"
+            },
+            "children": [
+              "wjfd85",
+              "x4wvqc"
+            ]
+          },
+          {
+            "id": "wjfd85",
+            "name": "div",
+            "parent": "x00dqg",
+            "settings": {
+              "_cssClasses": "fm-row"
+            },
+            "children": [
+              "ho4gd5",
+              "v7p0t2",
+              "6203zf"
+            ]
+          },
+          {
+            "id": "ho4gd5",
+            "name": "div",
+            "parent": "wjfd85",
+            "settings": {
+              "tag": "a",
+              "_cssClasses": "fm-logo",
+              "link": {
+                "type": "external",
+                "url": "#"
+              }
+            },
+            "children": [
+              "bgj9i0",
+              "xa6900"
+            ]
+          },
+          {
+            "id": "bgj9i0",
+            "name": "text-basic",
+            "parent": "ho4gd5",
+            "settings": {
+              "tag": "div",
+              "text": "forma"
+            },
+            "children": []
+          },
+          {
+            "id": "xa6900",
+            "name": "text-basic",
+            "parent": "ho4gd5",
+            "settings": {
+              "tag": "custom",
+              "customTag": "span",
+              "text": "®"
+            },
+            "children": []
+          },
+          {
+            "id": "v7p0t2",
+            "name": "text-basic",
+            "parent": "wjfd85",
+            "settings": {
+              "tag": "p",
+              "text": "Objects for everyday living."
+            },
+            "children": []
+          },
+          {
+            "id": "6203zf",
+            "name": "text-link",
+            "parent": "wjfd85",
+            "settings": {
+              "text": "Back to top ↑",
+              "link": {
+                "type": "external",
+                "url": "#"
+              }
+            },
+            "children": []
+          },
+          {
+            "id": "x4wvqc",
+            "name": "div",
+            "parent": "x00dqg",
+            "settings": {
+              "_cssClasses": "fm-footerbottom"
+            },
+            "children": [
+              "ho60fx",
+              "vfn6w2"
+            ]
+          },
+          {
+            "id": "ho60fx",
+            "name": "text-basic",
+            "parent": "x4wvqc",
+            "settings": {
+              "tag": "p",
+              "text": "Forma · An independent design concept"
+            },
+            "children": []
+          },
+          {
+            "id": "vfn6w2",
+            "name": "text-basic",
+            "parent": "x4wvqc",
+            "settings": {
+              "tag": "p",
+              "text": "Built with WordPress + Bricks"
+            },
+            "children": []
+          }
+        ],
+        "postId": 235,
+        "documentDigest": "4cfd04748bd58a2f287b7b7dfd5d1402f4aa8de04296045664fd422e0ff09687"
+      }
+    }
+  }
+}

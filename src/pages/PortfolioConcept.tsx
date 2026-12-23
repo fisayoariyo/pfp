@@ -84,6 +84,7 @@ function ConceptContact() {
       <div className="concept-contact__links">
         <button type="button" onClick={copy}>{copied ? 'Email copied' : 'Copy email'}</button>
         <a href="https://github.com/fisayoariyo" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/fisayomi-ariyo-02055a176/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
         <a href="https://instagram.com/fisayomiariyo" target="_blank" rel="noreferrer">Instagram ↗</a>
         <a href="https://wa.me/2347087710080" target="_blank" rel="noreferrer">WhatsApp ↗</a>
       </div>
@@ -291,14 +292,60 @@ export function PortfolioWorkIndex() {
 }
 
 export function PortfolioAbout() {
+  const timeline = [
+    ['Since 2019', 'WordPress development', 'I started building WordPress websites in 2019, working with themes, responsive layouts, CMS workflows and commerce.'],
+    ['About 2–3 years', 'React & Next.js', 'I moved into React and Next.js to build interactive interfaces and application experiences.'],
+    ['About 2 years', 'Backend development', 'I began working on APIs, databases, authentication and the systems behind the interface.'],
+    ['Currently learning', '.NET', 'I’m expanding my backend toolkit with .NET.'],
+  ]
+  const contributions = ['dotcharis-consult', 'hfei-cropex', 'cropex-admin', 'tata-eats']
+    .flatMap((slug) => projects.filter((project) => project.slug === slug))
   return (
     <PageFrame>
       <div className="concept-inner__heading">
         <span className="concept-kicker">Practice / About</span>
         <h1>About me</h1>
-        <p>I’m Fisayo Ariyo, a web designer and full-stack developer based in Lagos, Nigeria.</p>
+        <p>I’m Fisayo Ariyo, a web designer and full-stack developer based in Lagos, Nigeria. I’ve been building for the web since 2019.</p>
       </div>
+      <section className="about-story" aria-labelledby="about-journey">
+        <span className="concept-kicker">01 / Experience</span>
+        <h2 id="about-journey">My development journey</h2>
+        <div className="about-timeline">
+          {timeline.map(([period, title, description]) => <article key={title}>
+            <span className="concept-kicker">{period}</span>
+            <div><h3>{title}</h3><p>{description}</p></div>
+          </article>)}
+        </div>
+      </section>
+      <section className="about-story" aria-labelledby="about-product">
+        <span className="concept-kicker">02 / Product experience</span>
+        <h2 id="about-product">Beyond the code</h2>
+        <p>I recently completed a year as a product manager, connecting product decisions with design and development. That experience shaped how I think about users, priorities and the details that make a product useful.</p>
+        <p>I’ve also contributed features across products, from onboarding and verification workflows to storefronts and operational dashboards.</p>
+        <div className="about-project-links">
+          {contributions.map((project) => <Link key={project.slug} to={'/work/' + project.slug}>{project.title} <Arrow diagonal /></Link>)}
+        </div>
+        <p>More project highlights on Instagram</p>
+        <div className="about-project-links">
+          {[
+            ['Sphera.gg', '18134421781608742'],
+            ['Auto. Eng', '18104126783134636'],
+            ['Charis', '18119890456885066'],
+            ['GlobbTech', '18000596882967402'],
+            ['Nectrr', '18418833136147995'],
+          ].map(([name, id]) => <a key={id} href={'https://www.instagram.com/stories/highlights/' + id + '/'} target="_blank" rel="noreferrer">{name} <Arrow diagonal /></a>)}
+        </div>
+      </section>
+      <section className="about-story" aria-labelledby="about-tools">
+        <span className="concept-kicker">03 / Practice</span>
+        <h2 id="about-tools">How I work</h2>
+      </section>
       <AboutPractice />
+      <section className="about-story" aria-labelledby="about-personal">
+        <span className="concept-kicker">04 / Outside work</span>
+        <h2 id="about-personal">A little more about me</h2>
+        <p>I use AI tools to support research, prototyping and development, bringing my own judgment to the work. Away from the screen, I enjoy playing the drums.</p>
+      </section>
       <Link className="concept-button concept-inner__cta" to="/work">Explore my work <Arrow /></Link>
     </PageFrame>
   )
