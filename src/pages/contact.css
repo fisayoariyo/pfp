@@ -1,5 +1,6 @@
-.contact-page { max-width: 1100px; margin: 0 auto; }
+.contact-page { width: 100%; min-width: 0; max-width: 1100px; margin: 0 auto; }
 .contact-layout { display: grid; grid-template-columns: minmax(180px, 0.8fr) minmax(0, 1.5fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.contact-layout > *, .contact-form > *, .contact-pair > *, .contact-composer > *, .contact-mode > * { min-width: 0; }
 .contact-side { display: grid; gap: 0.8rem; }
 .contact-side a, .contact-inbox a { text-decoration: underline; text-underline-offset: 0.25em; overflow-wrap: anywhere; }
 .contact-side p, .contact-form small, .contact-voice small { color: var(--muted); }
@@ -12,8 +13,8 @@
   padding: 0.8rem 1rem; color: var(--ink); background: white; font: inherit;
 }
 .contact-form textarea { resize: vertical; }
-.contact-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-.contact-intents { display: flex; flex-wrap: wrap; gap: 0.65rem; border: 0; padding: 0; }
+.contact-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.contact-intents { display: flex; flex-wrap: wrap; gap: 0.65rem; border: 0; padding: 0; min-width: 0; margin: 0; }
 .contact-intents legend { margin-bottom: 0.65rem; }
 .contact-intents button, .contact-outline { border: 1px solid var(--line); border-radius: 999px; padding: 0.65rem 1rem; background: transparent; color: var(--ink); cursor: pointer; font: inherit; }
 .contact-intents button[aria-pressed="true"] { background: var(--ink); color: white; border-color: var(--ink); }
@@ -28,7 +29,7 @@
 .contact-composer { min-width: 0; margin: 0; padding: 0; border: 0; display: grid; gap: 0.8rem; }
 .contact-composer legend { padding: 0; margin-bottom: 0.8rem; font-weight: 600; }
 .contact-mode { display: flex; gap: 0.35rem; padding: 0.3rem; border: 1px solid var(--line); border-radius: 0.85rem; background: #eeede9; }
-.contact-mode button { flex: 1; min-height: 44px; padding: 0.5rem; border: 1px solid transparent; border-radius: 0.6rem; color: var(--muted); background: transparent; }
+.contact-mode button { flex: 1 1 0; min-height: 44px; padding: 0.5rem; border: 1px solid transparent; border-radius: 0.6rem; color: var(--muted); background: transparent; overflow-wrap: anywhere; }
 .contact-mode button[aria-pressed="true"] { background: white; color: var(--ink); border-color: var(--line); }
 .contact-composer textarea { display: block; min-height: 9rem; }
 .contact-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -43,14 +44,14 @@
 .contact-form label > input, .contact-form label > select { display: block; margin-top: 0.5rem; }
 .contact-form label small { margin-left: 0.35rem; }
 @media (max-width: 700px) {
-  .contact-layout, .contact-pair { grid-template-columns: 1fr; }
+  .contact-layout, .contact-pair { grid-template-columns: minmax(0, 1fr); }
   .contact-page { width: 100%; min-width: 0; }
   .contact-layout { gap: 1.75rem; }
   .contact-side { gap: 0.55rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
   .contact-form { gap: 1.1rem; min-width: 0; }
   .contact-form input:not([type="file"]), .contact-form select, .contact-form textarea { font-size: 16px; }
-  .contact-intents { display: grid; grid-template-columns: 1fr 1fr; }
-  .contact-intents button { padding-inline: 0.5rem; }
+  .contact-intents { display: flex; flex-wrap: wrap; }
+  .contact-intents button { flex: 1 1 8rem; min-width: 0; padding-inline: 0.5rem; white-space: normal; }
   .contact-form .concept-button { justify-self: stretch; justify-content: center; }
   .contact-mode button { font-size: 0.9rem; }
 }
