@@ -7,6 +7,12 @@ import './contact.css'
 
 type Intent = 'Project inquiry' | 'Video call request'
 const budgets = ['Under ₦250,000', '₦250,000–₦500,000', '₦500,000–₦1,000,000', '₦1,000,000+', 'Under $500', '$500–$1,500', '$1,500–$3,000', '$3,000+']
+const bookingUrl = (() => {
+  try {
+    const url = new URL(import.meta.env.VITE_BOOKING_URL || '')
+    return url.protocol === 'https:' ? url.href : ''
+  } catch { return '' }
+})()
 
 function VoiceNote({ onChange, onRecordingChange }: { onChange: (blob: Blob | null) => void; onRecordingChange: (recording: boolean) => void }) {
   const recorder = useRef<MediaRecorder | null>(null)
@@ -14,9 +20,17 @@ function VoiceNote({ onChange, onRecordingChange }: { onChange: (blob: Blob | nu
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null)
   const mounted = useRef(true)
   const [recording, setRecording] = useState(false)
+  const [elapsed, setElapsed] = useState(0)
+  const [starting, setStarting] = useState(false)
   const [preview, setPreview] = useState('')
   const [error, setError] = useState('')
-  useEffect(() => { onRecordingChange(recording) }, [recording, onRecordingChange])
+  useEffect(() => { onRecordingChange(recording || starting) }, [recording, starting, onRecordingChange])
+  useEffect(() => {
+    if (!recording) return
+    const start = Date.now()
+    const interval = setInterval(() => setElapsed(Math.min(60, Math.floor((Date.now() - start) / 1000))), 250)
+    return () => clearInterval(interval)
+  }, [recording])
   useEffect(() => {
     mounted.current = true
     return () => {
@@ -32,11 +46,13 @@ function VoiceNote({ onChange, onRecordingChange }: { onChange: (blob: Blob | nu
     if (recorder.current?.state === 'recording') recorder.current.stop()
   }
   async function start() {
+    if (starting || recording) return
     setError('')
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
       setError('Recording is unavailable in this browser. You can type your message instead.')
       return
     }
+    setStarting(true)
     try {
       const input = await navigator.mediaDevices.getUserMedia({ audio: true })
       if (!mounted.current) { input.getTracks().forEach((track) => track.stop()); return }
@@ -65,21 +81,22 @@ function VoiceNote({ onChange, onRecordingChange }: { onChange: (blob: Blob | nu
       }
       capture.onerror = () => { input.getTracks().forEach((track) => track.stop()); setRecording(false); setError('Recording failed. Please try again.') }
       capture.start(1000)
+      setElapsed(0)
       setRecording(true)
       timer.current = setTimeout(stop, 60000)
     } catch {
       stream.current?.getTracks().forEach((track) => track.stop())
       setError('Microphone access was unavailable. Check your browser permissions or type your message.')
-    }
+    } finally { if (mounted.current) setStarting(false) }
   }
   return <div className="contact-voice">
-    <span className="contact-label">Voice note <small>Optional · up to 60 seconds</small></span>
+    <small>Up to 60 seconds. Listen back before sending.</small>
     {preview && <audio controls src={preview} />}
+    {recording && <p role="status" className="contact-recording"><span /> Recording · 0:{String(elapsed).padStart(2, '0')} / 1:00</p>}
     <div className="contact-actions">
-      <button type="button" className="contact-outline" onClick={recording ? stop : () => void start()}>{recording ? 'Stop recording' : preview ? 'Record again' : 'Record voice note'}</button>
+      <button type="button" className="contact-outline" disabled={starting} onClick={recording ? stop : () => void start()}>{starting ? 'Opening microphone…' : recording ? 'Stop recording' : preview ? 'Record again' : 'Start recording'}</button>
       {preview && !recording && <button type="button" className="contact-plain" onClick={() => { onChange(null); setPreview('') }}>Remove</button>}
     </div>
-    {recording && <p role="status">Recording…</p>}
     {error && <p role="alert">{error}</p>}
   </div>
 }
@@ -94,14 +111,19 @@ export function ContactPage() {
   const [error, setError] = useState('')
   const [recordingKey, setRecordingKey] = useState(0)
   const [recording, setRecording] = useState(false)
+  const [messageMode, setMessageMode] = useState<'text' | 'voice'>('text')
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     if (recording) return
     setError('')
     const form = new FormData(event.currentTarget)
+    if (intent === 'Project inquiry' && (messageMode === 'voice' ? !voice : !String(form.get('message') || '').trim())) {
+      setError(messageMode === 'voice' ? 'Record a voice note or switch to typing your message.' : 'Add a message or choose a voice note.')
+      return
+    }
     form.set('intent', intent)
     form.set('budget', budget === 'custom' ? customBudget : budget)
-    if (voice) form.set('voice', voice, 'voice-note.' + (voice.type.includes('mp4') ? 'm4a' : voice.type.includes('ogg') ? 'ogg' : 'webm'))
+    if (voice && messageMode === 'voice') form.set('voice', voice, 'voice-note.' + (voice.type.includes('mp4') ? 'm4a' : voice.type.includes('ogg') ? 'ogg' : 'webm'))
     setBusy(true)
     try {
       const response = await fetch('/api/contact', { method: 'POST', body: form })
@@ -122,7 +144,8 @@ export function ContactPage() {
         <div className="contact-side">
           <span className="concept-kicker">Direct email</span>
           <a href="mailto:fisayomiariyo@gmail.com">fisayomiariyo@gmail.com ↗</a>
-          <p>Prefer a conversation? Choose a video call request and share what you’d like to discuss.</p>
+          <p>Prefer a conversation? {bookingUrl ? 'Book a time for a video call.' : 'Choose a video call request and share what you’d like to discuss.'}</p>
+          {bookingUrl && <a className="contact-book" href={bookingUrl} target="_blank" rel="noreferrer">Book a video call ↗</a>}
         </div>
         {sent ? <div className="contact-success" role="status">
           <h2>Request sent.</h2><p>Thanks for reaching out. I’ll reply to the email you provided.</p>
@@ -130,7 +153,7 @@ export function ContactPage() {
         </div> : <form className="contact-form" onSubmit={submit}>
           <fieldset className="contact-intents">
             <legend>What would you like?</legend>
-            {(['Project inquiry', 'Video call request'] as const).map((item) => <button key={item} type="button" aria-pressed={intent === item} onClick={() => setIntent(item)}>{item}</button>)}
+            {(['Project inquiry', 'Video call request'] as const).map((item) => <button key={item} type="button" aria-pressed={intent === item} onClick={() => setIntent(item)}>{item === 'Video call request' && bookingUrl ? 'Ask about a call' : item}</button>)}
           </fieldset>
           <div className="contact-pair">
             <label>Your name<input name="name" autoComplete="name" maxLength={100} required /></label>
@@ -144,10 +167,19 @@ export function ContactPage() {
             </select>
           </label>
           {budget === 'custom' && <label>Your budget<input value={customBudget} onChange={(event) => setCustomBudget(event.target.value)} placeholder="Amount and currency" maxLength={100} required /></label>}
-          <label>{intent === 'Video call request' ? 'What would you like to discuss?' : 'Tell me about your project'} <small>Or leave a voice note</small>
-            <textarea name="message" rows={5} maxLength={5000} placeholder={intent === 'Video call request' ? 'Include your timezone and availability if useful.' : 'Your idea, goals, timeline…'} />
-          </label>
-          <VoiceNote key={recordingKey} onChange={setVoice} onRecordingChange={setRecording} />
+          <fieldset className="contact-composer">
+            <legend>{intent === 'Video call request' ? 'What would you like to discuss?' : 'Tell me about your project'}</legend>
+            <div className="contact-mode" aria-label="Message format">
+              {(['text', 'voice'] as const).map((mode) => <button key={mode} type="button" disabled={recording} aria-pressed={messageMode === mode} onClick={() => setMessageMode(mode)}>{mode === 'text' ? 'Type a message' : 'Record a voice note'}</button>)}
+            </div>
+            <div hidden={messageMode !== 'text'}>
+              <label className="contact-sr" htmlFor="contact-message">Your message</label>
+              <textarea id="contact-message" name="message" rows={5} maxLength={5000} disabled={messageMode !== 'text'} placeholder={intent === 'Video call request' ? 'Include your timezone and availability if useful.' : 'Share your idea, goals and timeline…'} />
+            </div>
+            <div hidden={messageMode !== 'voice'}>
+              <VoiceNote key={recordingKey} onChange={setVoice} onRecordingChange={setRecording} />
+            </div>
+          </fieldset>
           <label>Reference link <small>Optional</small><input name="referenceUrl" type="url" placeholder="https://" maxLength={1000} /></label>
           <label>Reference file <small>Optional · image or PDF, up to 1.5 MB</small>
             <input name="reference" type="file" accept="image/png,image/jpeg,image/webp,application/pdf" onChange={(event) => {
